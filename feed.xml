@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:04:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:23:07 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -595,6 +595,15 @@ The Mitel MiCollab vulnerabilities are listed below -
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
     </item>
     <item>
+      <title>AI Is Exposing Problems Security Has Lived With for Years</title>
+      <link>https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years</link>
+      <description>At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.</description>
+      <pubDate>Wed, 25 Nov 2026 14:06:06 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years</guid>
+      <dc:creator>Tom Findling</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
       <title>Latin America Sees Cyberattacks on Ports, Pipelines &amp;amp;amp; Manufacturing</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing</link>
       <description>From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.</description>
@@ -755,6 +764,15 @@ The WordPress plugins team has proactively detected and blocked the threat befor
       <guid isPermaLink="true">https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>What Chasing the Holy Grail of Hacking Was Like</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking</link>
+      <description>Xint.io&amp;apos;s Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.</description>
+      <pubDate>Tue, 24 Nov 2026 23:30:19 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking</guid>
+      <dc:creator>Brian Pak</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
       <title>Satellites Have a Ground-Level Cybersecurity Problem</title>
@@ -1139,38 +1157,6 @@ The bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) fla
       <category>human rights</category>
       <category>laws</category>
       <category>LLM</category>
-    </item>
-    <item>
-      <title>AI-Assisted Attack Hits European Commission: What Went Offline</title>
-      <link>https://www.techrepublic.com/article/news-european-commission-ai-assisted-cyberattack-emea/</link>
-      <description>&amp;lt;p&amp;gt;The European Commission confirmed an AI-assisted cyberattack. See which staff services were disrupted and what IT teams can learn about keeping them available.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.techrepublic.com/article/news-european-commission-ai-assisted-cyberattack-emea/&amp;quot;&amp;gt;AI-Assisted Attack Hits European Commission: What Went Offline&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.techrepublic.com&amp;quot;&amp;gt;TechRepublic&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Mon, 23 Nov 2026 11:38:53 +0000</pubDate>
-      <guid isPermaLink="true">https://www.techrepublic.com/article/news-european-commission-ai-assisted-cyberattack-emea/</guid>
-      <dc:creator>Aminu Abdullahi</dc:creator>
-      <source url="https://www.techrepublic.com/rssfeeds/topic/cybersecurity/">Cybersecurity Archives - TechRepublic</source>
-      <category>Artificial Intelligence</category>
-      <category>Cybersecurity</category>
-      <category>EMEA</category>
-      <category>News</category>
-      <category>Privacy</category>
-      <category>Security</category>
-      <category>ai security</category>
-      <category>artex</category>
-      <category>business continuity</category>
-      <category>cert-eu</category>
-      <category>cyberattacks</category>
-      <category>european commission</category>
-      <category>european union</category>
-      <category>incident response</category>
-    </item>
-    <item>
-      <title>Cleverbridge Confirms Customers’ Payment Card Data Breached</title>
-      <link>https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/</link>
-      <description>The stolen information reportedly includes card numbers and security codes stored by Cleverbridge, putting affected individuals at immediate risk of fraud</description>
-      <pubDate>Mon, 23 Nov 2026 10:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
     </item>
   </channel>
 </rss>
