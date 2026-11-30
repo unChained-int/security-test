@@ -5,9 +5,22 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:42:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:20:36 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
+      <link>https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</link>
+      <description>A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.
+
+The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.
+
+&amp;quot;An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2</description>
+      <pubDate>Mon, 30 Nov 2026 11:16:07 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</title>
       <link>https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</link>
@@ -1143,21 +1156,6 @@ The bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) fla
       <guid isPermaLink="true">https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Humans Have Rights. Machines Do Not.</title>
-      <link>https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html</link>
-      <description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;This essay originally appeared in &amp;lt;a href=&amp;quot;https://www.techpolicy.press/humans-have-rights-machines-do-not/&amp;quot;&amp;gt;Tech Policy Press&amp;lt;/a&amp;gt;.&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;Last year, Character.AI &amp;lt;a href=&amp;quot;https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.59.0.pdf&amp;quot;&amp;gt;asked&amp;lt;/a&amp;gt; a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot&amp;amp;#8217;s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product&amp;amp;#8212;so product-liability law could not touch it. In May 2025, Judge Anne Conway &amp;lt;a href=&amp;quot;https://storage.courtlistener.com/recap/gov.uscourts.flmd.433581/gov.uscourts.flmd.433581.59.0.pdf&amp;quot;&amp;gt;accepted&amp;lt;/a&amp;gt; neither...&amp;lt;/p&amp;gt;</description>
-      <pubDate>Mon, 23 Nov 2026 12:00:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>AI</category>
-      <category>human rights</category>
-      <category>laws</category>
-      <category>LLM</category>
     </item>
   </channel>
 </rss>
