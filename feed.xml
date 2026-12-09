@@ -5,9 +5,366 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:59:34 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign</title>
+      <link>https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html</link>
+      <description>Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.
+
+The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.</description>
+      <pubDate>Wed, 09 Dec 2026 22:58:54 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>&amp;apos;Dolos&amp;apos; AI Attack Hides Malicious Instructions Inside Images</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images</link>
+      <description>The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.</description>
+      <pubDate>Wed, 09 Dec 2026 16:58:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images</guid>
+      <dc:creator>Elizabeth Montalbano</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools</title>
+      <link>https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/</link>
+      <description>Planted log entries could trick AI coding assistants into sending Kong credentials to attackers</description>
+      <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Linux Bug Enables Sandbox Escape in Claude Cowork</title>
+      <link>https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</link>
+      <description>Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you&amp;apos;re not looking.</description>
+      <pubDate>Wed, 09 Dec 2026 15:41:45 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</guid>
+      <dc:creator>Nate Nelson</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>The Quantum Leap: Preparing for Post Quantum Cryptography Featuring Microsoft</title>
+      <link>https://blog.pcisecuritystandards.org/the-quantum-leap-preparing-for-post-quantum-cryptography-featuring-microsoft</link>
+      <description>&amp;lt;div class=&amp;quot;hs-featured-image-wrapper&amp;quot;&amp;gt; 
+ &amp;lt;a class=&amp;quot;hs-featured-image-link&amp;quot; href=&amp;quot;https://blog.pcisecuritystandards.org/the-quantum-leap-preparing-for-post-quantum-cryptography-featuring-microsoft&amp;quot; title=&amp;quot;&amp;quot;&amp;gt; &amp;lt;img alt=&amp;quot;The Quantum Leap: Preparing for Post Quantum Cryptography Featuring Microsoft&amp;quot; class=&amp;quot;hs-featured-image&amp;quot; src=&amp;quot;https://blog.pcisecuritystandards.org/hubfs/Ashok-Misra-microsoft-blog.jpg&amp;quot; style=&amp;quot;width: auto !important; float: left; margin: 0 15px 15px 0;&amp;quot; /&amp;gt; &amp;lt;/a&amp;gt; 
+&amp;lt;/div&amp;gt; 
+&amp;lt;br /&amp;gt; 
+&amp;lt;p&amp;gt;Welcome to the PCI Security Standards Council’s blog series, The Quantum Leap: Preparing for Post Quantum Cryptography. This special, ongoing feature of our PCI Perspectives blog offers a resource for payment security industry stakeholders to share information about how they are taking steps to ensure their systems are crypto-agile into the future.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 15:23:53 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.pcisecuritystandards.org/the-quantum-leap-preparing-for-post-quantum-cryptography-featuring-microsoft</guid>
+      <dc:creator>amalone@pcisecuritystandards.org (Alicia Malone)</dc:creator>
+      <source url="https://blog.pcisecuritystandards.org/rss.xml">PCI Perspectives</source>
+      <category>Awareness</category>
+      <category>Interview</category>
+      <category>Post Quantum Cryptography</category>
+    </item>
+    <item>
+      <title>26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</title>
+      <link>https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html</link>
+      <description>A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library&amp;apos;s maintainers disclosed yesterday.
+
+glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through</description>
+      <pubDate>Wed, 09 Dec 2026 20:24:01 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Cobalt Strike Returns Online After AI-Driven Cyber Incident</title>
+      <link>https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/</link>
+      <description>Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident</description>
+      <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs</title>
+      <link>https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</link>
+      <description>Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.
+
+The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls</description>
+      <pubDate>Wed, 09 Dec 2026 19:57:04 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
+      <link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
+      <description>&amp;lt;p&amp;gt;A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/&amp;quot;&amp;gt;Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 14:23:45 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>exploited</category>
+      <category>Featured</category>
+      <category>Ivanti</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>StormStealer Infostealer Hides Payload Inside Playable MP4 Video</title>
+      <link>https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/</link>
+      <description>StormStealer pulls its final stage from a video that plays as a short black clip</description>
+      <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Australia Post Data Breach Impacts 5.3 Million People</title>
+      <link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
+      <description>&amp;lt;p&amp;gt;The hackers accessed personal, contact, and employment information, but no banking or credit card details.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/&amp;quot;&amp;gt;Australia Post Data Breach Impacts 5.3 Million People&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>Australia</category>
+      <category>Australia Post</category>
+      <category>data breach</category>
+    </item>
+    <item>
+      <title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
+      <link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
+      <description>&amp;lt;p&amp;gt;Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/&amp;quot;&amp;gt;ICS Patch Tuesday: Siemens, Schneider Close Out the Year&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 13:39:14 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>ICS/OT</category>
+      <category>ICS</category>
+      <category>ICS Patch Tuesday</category>
+      <category>Patch Tuesday</category>
+      <category>Schneider Electric</category>
+      <category>Siemens</category>
+    </item>
+    <item>
+      <title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
+      <link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
+      <description>&amp;lt;p&amp;gt;The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/&amp;quot;&amp;gt;Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 12:41:11 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>Cobalt Strike</category>
+      <category>data breach</category>
+      <category>Fortra</category>
+    </item>
+    <item>
+      <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
+      <link>https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</link>
+      <description>Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
+
+The escape worked in gVisor&amp;apos;s default configuration, and the last fix was shipped last week.
+
+Operators who run untrusted containers on gVisor</description>
+      <pubDate>Wed, 09 Dec 2026 18:10:00 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html</link>
+      <description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;This essay originally appeared in &amp;lt;a href=&amp;quot;https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security&amp;quot;&amp;gt;The Guardian&amp;lt;/a&amp;gt;.&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;It&amp;amp;#8217;s been a crazy week for cryptography and AI.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;For those who aren&amp;amp;#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&amp;amp;#8217;s what lets us do email, banking and other transactions knowing our messages won&amp;amp;#8217;t be intercepted in transit.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&amp;amp;#8217;ve done it at least twice in the last week...&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 12:03:32 +0000</pubDate>
+      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html</guid>
+      <dc:creator>Bruce Schneier</dc:creator>
+      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
+      <category>Uncategorized</category>
+      <category>AI</category>
+      <category>algorithms</category>
+      <category>cryptanalysis</category>
+      <category>encryption</category>
+      <category>LLM</category>
+      <category>quantum cryptography</category>
+    </item>
+    <item>
+      <title>NIST’s International Cybersecurity and Privacy Engagement Update – Looking Back on International Engagement on NIST Frameworks and Guidelines in 2026</title>
+      <link>https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking</link>
+      <description>Over the past year, NIST has continued to engage with our international stakeholders to strengthen the implementation of NIST cybersecurity and privacy resources and frameworks to help them improve cybersecurity risk management. We look forward to more opportunities in the next year to increase this collaboration and focus on helping partners implement NIST resources, leverage international standards, and adopt secure technologies. Here are some ways we have worked with stakeholders in government and industry across the world this year. We remain committed to close collaboration on our</description>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking</guid>
+      <dc:creator>Amy Mahn</dc:creator>
+      <source url="https://www.nist.gov/blogs/cybersecurity-insights/rss.xml">Cybersecurity Insights</source>
+    </item>
+    <item>
+      <title>Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure</title>
+      <link>https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</link>
+      <description>&amp;lt;p&amp;gt;Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/&amp;quot;&amp;gt;Microsoft &amp;amp;#8216;NemesIIS&amp;amp;#8217; Vulnerability Exploited Within Hours of Disclosure&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 11:41:47 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>.NET</category>
+      <category>exploited</category>
+      <category>Featured</category>
+      <category>Microsoft</category>
+      <category>NemesIIS</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>Chrome, Firefox Updates Patch 387 Vulnerabilities</title>
+      <link>https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</link>
+      <description>&amp;lt;p&amp;gt;The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/&amp;quot;&amp;gt;Chrome, Firefox Updates Patch 387 Vulnerabilities&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 11:30:21 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>Chrome</category>
+      <category>Firefox</category>
+      <category>patches</category>
+      <category>vulnerabilities</category>
+    </item>
+    <item>
+      <title>The Top 5 Predictions for AI Penetration Testing in 2027</title>
+      <link>https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</link>
+      <description>For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual</description>
+      <pubDate>Wed, 09 Dec 2026 17:00:00 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure</title>
+      <link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</link>
+      <description>A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.
+
+The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core</description>
+      <pubDate>Wed, 09 Dec 2026 16:56:24 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts</title>
+      <link>https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html</link>
+      <description>Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.
+
+&amp;quot;The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds</description>
+      <pubDate>Wed, 09 Dec 2026 16:37:42 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Cyberattacks Hit Several Munich Re Group Companies</title>
+      <link>https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</link>
+      <description>&amp;lt;p&amp;gt;The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/&amp;quot;&amp;gt;Cyberattacks Hit Several Munich Re Group Companies&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 10:54:02 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Uncategorized</category>
+      <category>cyberattack</category>
+      <category>Featured</category>
+      <category>insurance</category>
+      <category>Munich Re</category>
+    </item>
+    <item>
+      <title>UK Government Unveils National Cyber Action Plan with Urgent Call to Action</title>
+      <link>https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/</link>
+      <description>The UK&amp;apos;s National Cyber Action Plan includes ransomware payment ban and legislative reforms</description>
+      <pubDate>Wed, 09 Dec 2026 09:35:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
+      <link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
+      <description>&amp;lt;p&amp;gt;Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/&amp;quot;&amp;gt;Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 09 Dec 2026 09:11:10 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>Enterprise Patch Tuesday</category>
+      <category>Featured</category>
+      <category>Patch Tuesday</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days</title>
+      <link>https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/</link>
+      <description>Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year&amp;apos;s total security fixes beyond 6600</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers</title>
+      <link>https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</link>
+      <description>A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server&amp;apos;s memory to anyone who can reach it over the network.
+
+Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application&amp;apos;s cryptographic keys, allowing an attacker to run commands without logging in.
+
+Microsoft fixed the flaw, tracked as</description>
+      <pubDate>Wed, 09 Dec 2026 12:34:21 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request</title>
+      <link>https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html</link>
+      <description>A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled.
+
+Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday&amp;apos;s monthly security updates. The researchers have since published full technical</description>
+      <pubDate>Wed, 09 Dec 2026 12:12:54 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them</title>
+      <link>https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html</link>
+      <description>Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release.
+
+Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197</description>
+      <pubDate>Wed, 09 Dec 2026 11:52:36 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</title>
+      <link>https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html</link>
+      <description>Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit.
+
+The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud</description>
+      <pubDate>Wed, 09 Dec 2026 11:52:09 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</title>
+      <link>https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html</link>
+      <description>Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography.
+
+&amp;quot;Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security</description>
+      <pubDate>Wed, 09 Dec 2026 10:22:38 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>South Korea, Singapore, Hong Kong Scramble Following Financial Breaches</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches</link>
@@ -44,7 +401,7 @@
     <item>
       <title>Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes</title>
       <link>https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes</link>
-      <description>December&amp;apos;s release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &amp;amp;quot;NemesIIS.&amp;amp;quot;</description>
+      <description>December&amp;apos;s release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &amp;amp;quot;NemesIIS.&amp;amp;quot;</description>
       <pubDate>Tue, 08 Dec 2026 22:35:06 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes</guid>
       <dc:creator>Jai Vijayan</dc:creator>
@@ -157,20 +514,6 @@ The campaign &amp;quot;tries to trick AI coding agents into pushing their codeba
       <category>Kora Security</category>
     </item>
     <item>
-      <title>Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp;amp; Agricultural Cybersecurity</title>
-      <link>https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</link>
-      <description>&amp;lt;p&amp;gt;As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/&amp;quot;&amp;gt;Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp;amp;amp; Agricultural Cybersecurity&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</guid>
-      <dc:creator>Brian Schleifer</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>ICS/OT</category>
-      <category>ICS</category>
-      <category>OT</category>
-      <category>Podcast</category>
-    </item>
-    <item>
       <title>Mirai&amp;apos;s IoT/OT Threat Dominance Exposes Persistent Security Gaps</title>
       <link>https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps</link>
       <description>The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.</description>
@@ -186,21 +529,6 @@ The campaign &amp;quot;tries to trick AI coding agents into pushing their codeba
       <pubDate>Tue, 08 Dec 2026 15:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
-      <link>https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</link>
-      <description>&amp;lt;p&amp;gt;The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/&amp;quot;&amp;gt;SAP Patches Critical Flaws on December 2026 Patch Day&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 15:02:56 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>Patch</category>
-      <category>Patch Tuesday</category>
-      <category>SAP</category>
-      <category>vulnerability</category>
     </item>
     <item>
       <title>Australia Post Breach Hits Five Million Customers and Staff</title>
@@ -222,19 +550,6 @@ Last week, Fortra said it took immediate precautionary measures,</description>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>HashiCorp Restricts Software Releases Following Cyberattack</title>
-      <link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
-      <description>&amp;lt;p&amp;gt;Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/&amp;quot;&amp;gt;HashiCorp Restricts Software Releases Following Cyberattack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 13:29:32 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Data Breaches</category>
-      <category>data breach</category>
-      <category>HashiCorp</category>
     </item>
     <item>
       <title>What Is Post-Quantum Cryptography (PQC)?</title>
@@ -280,31 +595,6 @@ Its Australian parent company, Megaport, halted trading in its</description>
       <category>LLM</category>
     </item>
     <item>
-      <title>South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</title>
-      <link>https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</link>
-      <description>&amp;lt;p&amp;gt;Transnet Port Terminals said a key operating system was taken offline after the attack.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/&amp;quot;&amp;gt;South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</guid>
-      <dc:creator>Associated Press</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Incident Response</category>
-    </item>
-    <item>
-      <title>Cybersecurity M&amp;amp;A Roundup: 31 Deals Announced in November 2026</title>
-      <link>https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</link>
-      <description>&amp;lt;p&amp;gt;CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/&amp;quot;&amp;gt;Cybersecurity M&amp;amp;#038;A Roundup: 31 Deals Announced in November 2026&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 11:53:13 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Funding/M&amp;amp;A</category>
-      <category>M&amp;amp;A Tracker</category>
-      <category>Acquisitions</category>
-      <category>M&amp;amp;A</category>
-    </item>
-    <item>
       <title>5 AI Attacks of 2026: What to Test on Your Website Now</title>
       <link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link>
       <description>TL;DR
@@ -340,20 +630,6 @@ The bug, tracked as CVE-2026-143532, was announced on the kernel&amp;apos;s CVE 
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</title>
-      <link>https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</link>
-      <description>&amp;lt;p&amp;gt;LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/&amp;quot;&amp;gt;South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 10:50:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/</guid>
-      <dc:creator>Associated Press</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Cybercrime</category>
-      <category>cyberattack</category>
-      <category>disruption</category>
-      <category>LG Energy Solution</category>
-    </item>
-    <item>
       <title>Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec</title>
       <link>https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html</link>
       <description>Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.
@@ -363,37 +639,6 @@ One of the most significant upgrades coming to Android 18 is the introduction of
       <guid isPermaLink="true">https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Researcher Earns $75,000 for Google.com Vulnerability</title>
-      <link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link>
-      <description>&amp;lt;p&amp;gt;A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/&amp;quot;&amp;gt;Researcher Earns $75,000 for Google.com Vulnerability&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 10:40:24 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>bug bounty program</category>
-      <category>google</category>
-      <category>vulnerability</category>
-    </item>
-    <item>
-      <title>Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</title>
-      <link>https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</link>
-      <description>&amp;lt;p&amp;gt;Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/&amp;quot;&amp;gt;Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 10:30:19 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Data Breaches</category>
-      <category>Ransomware</category>
-      <category>data breach</category>
-      <category>Emperador</category>
-      <category>Featured</category>
-      <category>Nestle</category>
-      <category>The Cabal</category>
     </item>
     <item>
       <title>LG Energy Recovers After Cyber-Attack Forced Global Shutdown</title>
@@ -955,255 +1200,6 @@ Its</description>
 The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl</description>
       <pubDate>Fri, 04 Dec 2026 16:31:47 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians</title>
-      <link>https://www.infosecurity-magazine.com/news/woolworths-attack-personal/</link>
-      <description>Woolworths Group disclosed a cyber incident on December 4, warning customers that personal details and rewards points balances may have been breached</description>
-      <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/woolworths-attack-personal/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program</title>
-      <link>https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/</link>
-      <description>ENISA will now be co-responsible for the governance, coordination and operational oversight of the CVE program</description>
-      <pubDate>Fri, 04 Dec 2026 10:10:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>AI Agent Security: Why Prompt Guardrails Aren’t Enough</title>
-      <link>https://www.techrepublic.com/article/news-ai-agent-security-prompt-guardrails/</link>
-      <description>&amp;lt;p&amp;gt;Two studies show where AI agent guardrails can fall short. Learn how to enforce access outside the model and capture an audit trail for denied requests.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.techrepublic.com/article/news-ai-agent-security-prompt-guardrails/&amp;quot;&amp;gt;AI Agent Security: Why Prompt Guardrails Aren’t Enough&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.techrepublic.com&amp;quot;&amp;gt;TechRepublic&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 04 Dec 2026 09:50:26 +0000</pubDate>
-      <guid isPermaLink="true">https://www.techrepublic.com/article/news-ai-agent-security-prompt-guardrails/</guid>
-      <dc:creator>Tim Freestone</dc:creator>
-      <source url="https://www.techrepublic.com/rssfeeds/topic/cybersecurity/">Cybersecurity Archives - TechRepublic</source>
-      <category>Artificial Intelligence</category>
-      <category>Chatbots</category>
-      <category>Cybersecurity</category>
-      <category>News</category>
-      <category>Security</category>
-      <category>access control</category>
-      <category>ai agent security</category>
-      <category>ai agents</category>
-      <category>AI governance</category>
-      <category>AI guardrails</category>
-      <category>audit logs</category>
-      <category>cybersecurity</category>
-      <category>data loss prevention</category>
-    </item>
-    <item>
-      <title>Singapore’s AI Rollout Has an Infrastructure Problem, Survey Finds</title>
-      <link>https://www.techrepublic.com/article/news-singapore-ai-infrastructure-challenges-apac/</link>
-      <description>&amp;lt;p&amp;gt;Nearly all surveyed Singapore IT leaders report AI infrastructure challenges, with cybersecurity, network latency and automation among their biggest concerns.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.techrepublic.com/article/news-singapore-ai-infrastructure-challenges-apac/&amp;quot;&amp;gt;Singapore’s AI Rollout Has an Infrastructure Problem, Survey Finds&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.techrepublic.com&amp;quot;&amp;gt;TechRepublic&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 04 Dec 2026 09:37:21 +0000</pubDate>
-      <guid isPermaLink="true">https://www.techrepublic.com/article/news-singapore-ai-infrastructure-challenges-apac/</guid>
-      <dc:creator>TechRepublic Staff</dc:creator>
-      <source url="https://www.techrepublic.com/rssfeeds/topic/cybersecurity/">Cybersecurity Archives - TechRepublic</source>
-      <category>AI Governance &amp;amp; Policy</category>
-      <category>ai infrastructure</category>
-      <category>APAC</category>
-      <category>Artificial Intelligence</category>
-      <category>Asean</category>
-      <category>Cybersecurity</category>
-      <category>IT Management</category>
-      <category>News</category>
-      <category>AI governance</category>
-      <category>Colt Technology Services</category>
-      <category>cybersecurity</category>
-      <category>enterprise ai</category>
-      <category>it spending</category>
-      <category>network latency</category>
-      <category>Singapore</category>
-    </item>
-    <item>
-      <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-      <link>https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</link>
-      <description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.
-
-The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.
-
-Zimbra released version 10.1.22 the same day, but the</description>
-      <pubDate>Fri, 04 Dec 2026 12:56:58 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</title>
-      <link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
-      <description>The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
-
-As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms</description>
-      <pubDate>Fri, 04 Dec 2026 12:38:57 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
-      <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been</description>
-      <pubDate>Fri, 04 Dec 2026 09:49:14 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes</title>
-      <link>https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought</link>
-      <description>Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.</description>
-      <pubDate>Thu, 03 Dec 2026 22:51:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought</guid>
-      <dc:creator>Robert Lemos</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Game Consoles, Smartwatches Lurk on Critical Networks</title>
-      <link>https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks</link>
-      <description>A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.</description>
-      <pubDate>Thu, 03 Dec 2026 22:27:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks</guid>
-      <dc:creator>Jai Vijayan</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>AWS Announces New Continuum Capabilities to Boost AI Security</title>
-      <link>https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent</link>
-      <description>At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.</description>
-      <pubDate>Thu, 03 Dec 2026 21:47:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent</guid>
-      <dc:creator>Agam Shah</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>UK to Ban Ransom Payments &amp;amp;amp; Mandate Incident Reporting</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting</link>
-      <description>Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.</description>
-      <pubDate>Thu, 03 Dec 2026 21:23:04 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting</guid>
-      <dc:creator>Nate Nelson</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>What We Missed: 1Password Breached Via GitHub Account</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account</link>
-      <description>In this video, Dark Reading editors discuss some of the news they didn&amp;apos;t get a chance to cover, including a series of high-profile breaches against US government networks.</description>
-      <pubDate>Thu, 03 Dec 2026 20:50:06 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account</guid>
-      <dc:creator>Rob Wright</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
-      <link>https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</link>
-      <description>A critical flaw in the Linux kernel&amp;apos;s Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
-
-The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.</description>
-      <pubDate>Thu, 03 Dec 2026 23:53:43 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</title>
-      <link>https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</link>
-      <description>It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week&amp;apos;s stories show just how differently they go about it.
-
-Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,</description>
-      <pubDate>Thu, 03 Dec 2026 23:15:35 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</title>
-      <link>https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</link>
-      <description>A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.
-
-The one requirement is network access to the controller&amp;apos;s online services, the interface used to program and manage it.
-
-Thirteen of the 26 affected products have a fixed version</description>
-      <pubDate>Thu, 03 Dec 2026 23:13:10 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</title>
-      <link>https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html</link>
-      <description>An &amp;quot;active and evolving&amp;quot; campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim&amp;apos;s Python dependencies as a key to unlock the payload.
-
-The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion</description>
-      <pubDate>Thu, 03 Dec 2026 22:54:41 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</title>
-      <link>https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</link>
-      <description>Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.
-
-The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the</description>
-      <pubDate>Thu, 03 Dec 2026 22:34:49 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Lunex Stealer Targets European Hospitality With New Script Chain</title>
-      <link>https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/</link>
-      <description>ThreatDown finds Lunex Stealer swapping MSI installers for a five-stage script chain</description>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</title>
-      <link>https://thehackernews.com/2026/12/lunex-stealer-targets-european.html</link>
-      <description>Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.
-
-&amp;quot;Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a</description>
-      <pubDate>Thu, 03 Dec 2026 19:43:09 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/lunex-stealer-targets-european.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Ransomware Attacks Hit Record Monthly High in November</title>
-      <link>https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/</link>
-      <description>Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group</description>
-      <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Accelerating Your Path to Post-Quantum Safety</title>
-      <link>https://www.upguard.com/blog/path-to-post-quantum-safety</link>
-      <description>The NSA urges an immediate shift to post-quantum cryptography (PQC). Learn how to fix visible TLS, certificate, and vendor risks today with UpGuard.</description>
-      <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.upguard.com/blog/path-to-post-quantum-safety</guid>
-      <source url="https://www.upguard.com/blog/rss.xml">UpGuard Blog</source>
-    </item>
-    <item>
-      <title>How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks</title>
-      <link>https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html</link>
-      <description>Having multi-factor authentication (MFA) in place doesn&amp;apos;t mean your organization is safe from account takeover.
-
-Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren&amp;apos;t necessarily new techniques. AI is simply making them faster and easier to scale.
-
-Even organizations using phishing-resistant MFA can</description>
-      <pubDate>Thu, 03 Dec 2026 18:04:55 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
