@@ -5,9 +5,261 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:06:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:54:30 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</title>
+      <link>https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</link>
+      <description>&amp;lt;p&amp;gt;The information of White House personnel, federal judges and congressional staff was compromised.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/&amp;quot;&amp;gt;Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</guid>
+      <dc:creator>Associated Press</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>data breach</category>
+      <category>FBI</category>
+    </item>
+    <item>
+      <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
+      <link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
+      <description>GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.
+
+The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization&amp;apos;s own server and follows that link</description>
+      <pubDate>Fri, 11 Dec 2026 13:43:21 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Thai Opposition Leader&amp;apos;s iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates</title>
+      <link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
+      <description>The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto&amp;apos;s Citizen Lab said in a report published yesterday.
+
+Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the</description>
+      <pubDate>Fri, 11 Dec 2026 12:49:57 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
+      <link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
+      <description>Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.
+
+&amp;quot;As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential</description>
+      <pubDate>Fri, 11 Dec 2026 12:36:30 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud</title>
+      <link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
+      <description>Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims&amp;apos; money, the Milan-based fraud-prevention company Cleafy said this week.
+
+The kit, which the company calls WalletLink, runs inside the browser on a victim&amp;apos;s Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.
+
+It is also</description>
+      <pubDate>Fri, 11 Dec 2026 12:05:13 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability</title>
+      <link>https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</link>
+      <description>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.
+
+The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.
+
+&amp;quot;Successful exploitation requires an affected application to use ASP.NET Forms</description>
+      <pubDate>Fri, 11 Dec 2026 10:33:54 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Researchers Trick Offensive AI Agents Into Playing Video Games</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</link>
+      <description>The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.</description>
+      <pubDate>Thu, 10 Dec 2026 21:43:49 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</guid>
+      <dc:creator>Alexander Culafi</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Who Knew DNA Could Secure Data Storage?</title>
+      <link>https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage</link>
+      <description>New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.</description>
+      <pubDate>Thu, 10 Dec 2026 20:38:29 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage</guid>
+      <dc:creator>Arielle Waldman</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Sharing Isn&amp;apos;t Caring: Break One System, Chill a Whole Industry</title>
+      <link>https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk</link>
+      <description>Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.</description>
+      <pubDate>Thu, 10 Dec 2026 19:38:50 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk</guid>
+      <dc:creator>Robert Lemos</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</title>
+      <link>https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</link>
+      <description>A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
+
+Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
+
+&amp;quot;An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated</description>
+      <pubDate>Fri, 11 Dec 2026 00:14:25 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</title>
+      <link>https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</link>
+      <description>Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
+
+&amp;quot;An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an</description>
+      <pubDate>Thu, 10 Dec 2026 23:48:28 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</link>
+      <description>How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week&amp;apos;s stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.
+
+There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some</description>
+      <pubDate>Thu, 10 Dec 2026 23:37:02 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws</title>
+      <link>https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</link>
+      <description>Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.
+
+The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the</description>
+      <pubDate>Thu, 10 Dec 2026 23:13:18 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Emperador Ransomware Attack Spills From One Company to Another</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another</link>
+      <description>The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.</description>
+      <pubDate>Thu, 10 Dec 2026 16:33:02 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another</guid>
+      <dc:creator>Jai Vijayan</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace</title>
+      <link>https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html</link>
+      <description>Two flaws in the Linux kernel&amp;apos;s TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.
+
+His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches.
+
+The flaws sit in how the kernel handles network</description>
+      <pubDate>Thu, 10 Dec 2026 21:53:21 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware</title>
+      <link>https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/</link>
+      <description>PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails</description>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Exploitation of NemesIIS .NET Framework Flaw Surges</title>
+      <link>https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</link>
+      <description>&amp;lt;p&amp;gt;More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/&amp;quot;&amp;gt;Exploitation of NemesIIS .NET Framework Flaw Surges&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 10 Dec 2026 15:31:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>.NET</category>
+      <category>exploited</category>
+      <category>NemesIIS</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>Payment Security for Fintech: Powering Innovation Through Trust</title>
+      <link>https://blog.pcisecuritystandards.org/payment-security-for-fintech-powering-innovation-through-trust</link>
+      <description>&amp;lt;div class=&amp;quot;hs-featured-image-wrapper&amp;quot;&amp;gt; 
+ &amp;lt;a class=&amp;quot;hs-featured-image-link&amp;quot; href=&amp;quot;https://blog.pcisecuritystandards.org/payment-security-for-fintech-powering-innovation-through-trust&amp;quot; title=&amp;quot;&amp;quot;&amp;gt; &amp;lt;img alt=&amp;quot;Payment Security for Fintech: Powering Innovation Through Trust&amp;quot; class=&amp;quot;hs-featured-image&amp;quot; src=&amp;quot;https://blog.pcisecuritystandards.org/hubfs/2026-blog/fintech-blog@2x.jpg&amp;quot; style=&amp;quot;width: auto !important; float: left; margin: 0 15px 15px 0;&amp;quot; /&amp;gt; &amp;lt;/a&amp;gt; 
+&amp;lt;/div&amp;gt; 
+&amp;lt;br /&amp;gt; 
+&amp;lt;p&amp;gt;Fintech moves fast. New ideas, new platforms and new ways to pay are transforming the global payment landscape. From mobile payment acceptance and digital wallets to tokenization and cloud-based technologies, fintech organizations are redefining how businesses and consumers interact with payments.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 10 Dec 2026 15:02:30 +0000</pubDate>
+      <guid isPermaLink="true">https://blog.pcisecuritystandards.org/payment-security-for-fintech-powering-innovation-through-trust</guid>
+      <dc:creator>amalone@pcisecuritystandards.org (Alicia Malone)</dc:creator>
+      <source url="https://blog.pcisecuritystandards.org/rss.xml">PCI Perspectives</source>
+      <category>Guidance</category>
+      <category>Awareness</category>
+      <category>PCI SSC</category>
+      <category>Participation</category>
+    </item>
+    <item>
+      <title>Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV</title>
+      <link>https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</link>
+      <description>&amp;lt;p&amp;gt;The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/&amp;quot;&amp;gt;Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 10 Dec 2026 14:28:05 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Artificial Intelligence</category>
+      <category>Vulnerabilities</category>
+      <category>CISA KEV</category>
+      <category>exploited</category>
+      <category>Featured</category>
+      <category>Linux</category>
+      <category>Linux kernel</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts</title>
+      <link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html</link>
+      <description>A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.
+
+The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft&amp;apos;s Internet Information Services (IIS) web server. It was</description>
+      <pubDate>Thu, 10 Dec 2026 19:30:57 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Nestle Confirms Hackers Accessed Employee and Consumer Data</title>
+      <link>https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</link>
+      <description>&amp;lt;p&amp;gt;The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/&amp;quot;&amp;gt;Nestle Confirms Hackers Accessed Employee and Consumer Data&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 10 Dec 2026 13:25:16 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>data breach</category>
+      <category>Nestle</category>
+      <category>Ransomware</category>
+    </item>
     <item>
       <title>Data Breaches Drive Price Hikes at 44% of Small Businesses</title>
       <link>https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/</link>
@@ -184,22 +436,6 @@ In Bitdefender&amp;apos;s 2025 analysis of 700,000 incidents, living-off-the-lan
       <category>Zero Trust</category>
     </item>
     <item>
-      <title>Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</title>
-      <link>https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</link>
-      <description>&amp;lt;p&amp;gt;The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/&amp;quot;&amp;gt;Cisco Warns of Another Exploited Secure Email Gateway Vulnerability&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 07:40:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>Cisco</category>
-      <category>exploited</category>
-      <category>Featured</category>
-      <category>vulnerability</category>
-      <category>Zero-Day</category>
-    </item>
-    <item>
       <title>Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups</title>
       <link>https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</link>
       <description>A critical flaw in Apache HTTP Server&amp;apos;s HTTP/2 module allows a remote attacker to corrupt the server&amp;apos;s memory, crash one of its child processes, and potentially lead to remote code execution.
@@ -248,17 +484,6 @@ The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of co
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>The Hidden Cost of Bias in Cybersecurity</title>
-      <link>https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</link>
-      <description>&amp;lt;p&amp;gt;Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/&amp;quot;&amp;gt;The Hidden Cost of Bias in Cybersecurity&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</guid>
-      <dc:creator>Joshua Goldfarb</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Management &amp;amp; Strategy</category>
-    </item>
-    <item>
       <title>Critical Microsoft &amp;apos;NemesIIS&amp;apos; Flaw Under Active Exploitation</title>
       <link>https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation</link>
       <description>CVE-2026-142748, a remote code execution flaw affecting Microsoft&amp;apos;s Internet Information Services (IIS), could have a broad reach across the tech ecosystem.</description>
@@ -270,7 +495,7 @@ The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of co
     <item>
       <title>Fortra Confirms Cobalt Strike Disruption Was a Cyberattack</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack</link>
-      <description>The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.</description>
+      <description>The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.</description>
       <pubDate>Wed, 09 Dec 2026 21:14:07 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack</guid>
       <dc:creator>Alexander Culafi</dc:creator>
@@ -307,7 +532,7 @@ The activity, tracked by Check Point Research (CPR) under the moniker Caspian Ra
     <item>
       <title>Linux Bug Enables Sandbox Escape in Claude Cowork</title>
       <link>https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</link>
-      <description>Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you&amp;apos;re not looking.</description>
+      <description>Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you&amp;apos;re not looking.</description>
       <pubDate>Wed, 09 Dec 2026 15:41:45 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</guid>
       <dc:creator>Nate Nelson</dc:creator>
@@ -360,41 +585,12 @@ The malware has been codenamed TURNTAG by Dragos, which attributed the artifact 
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
-      <link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
-      <description>&amp;lt;p&amp;gt;A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/&amp;quot;&amp;gt;Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 09 Dec 2026 14:23:45 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>exploited</category>
-      <category>Featured</category>
-      <category>Ivanti</category>
-      <category>vulnerability</category>
-    </item>
-    <item>
       <title>StormStealer Infostealer Hides Payload Inside Playable MP4 Video</title>
       <link>https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/</link>
       <description>StormStealer pulls its final stage from a video that plays as a short black clip</description>
       <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Australia Post Data Breach Impacts 5.3 Million People</title>
-      <link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
-      <description>&amp;lt;p&amp;gt;The hackers accessed personal, contact, and employment information, but no banking or credit card details.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/&amp;quot;&amp;gt;Australia Post Data Breach Impacts 5.3 Million People&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Data Breaches</category>
-      <category>Australia</category>
-      <category>Australia Post</category>
-      <category>data breach</category>
     </item>
     <item>
       <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
@@ -949,206 +1145,6 @@ An AI SOC is only as effective as the detections that feed it. When those detect
       <guid isPermaLink="true">https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution</title>
-      <link>https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html</link>
-      <description>TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.
-
-The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.
-
-&amp;quot;Successful exploitation could allow an attacker to execute code on affected devices over a network.</description>
-      <pubDate>Mon, 07 Dec 2026 18:26:26 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Privacy Violations in LLMs</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html</link>
-      <description>&amp;lt;p&amp;gt;Turns out LLMs regularly &amp;lt;a href=&amp;quot;https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks&amp;quot;&amp;gt;violate privacy&amp;lt;/a&amp;gt;:&amp;lt;/p&amp;gt;
-&amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...&amp;lt;/p&amp;gt;&amp;lt;/blockquote&amp;gt;</description>
-      <pubDate>Mon, 07 Dec 2026 12:03:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>AI</category>
-      <category>leaks</category>
-      <category>LLM</category>
-      <category>privacy</category>
-      <category>supply chain</category>
-    </item>
-    <item>
-      <title>Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware</title>
-      <link>https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html</link>
-      <description>Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.
-
-&amp;quot;Poland was ruled for years by an organized criminal group,&amp;quot; Tusk wrote in an X post, referring to the Law and Justice (</description>
-      <pubDate>Mon, 07 Dec 2026 17:09:40 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Reddit Withdraws Appeal Over £14.5m Data Privacy Fine</title>
-      <link>https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/</link>
-      <description>Reddit has withdrawn its appeal against a £14.5m ICO fine after regulators found the platform failed to lawfully process children’s personal data and verify users&amp;apos; age</description>
-      <pubDate>Mon, 07 Dec 2026 10:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence</title>
-      <link>https://www.infosecurity-magazine.com/news/microsoft-exchange-server/</link>
-      <description>A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release</description>
-      <pubDate>Mon, 07 Dec 2026 10:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/microsoft-exchange-server/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>MI6 Boss Warns of “Complex Cyber Disruption Ahead”</title>
-      <link>https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/</link>
-      <description>Secret Intelligence Service chief Blaise Metreweli wants AI vendors to invest more in defensive planning</description>
-      <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/mi6-boss-warns-complex-cyber/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor</title>
-      <link>https://thehackernews.com/2026/12/patchwork-hackers-target-123.html</link>
-      <description>Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.
-
-Targets of the spear-phishing attacks primarily include government entities, telecommunications</description>
-      <pubDate>Mon, 07 Dec 2026 13:58:10 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/patchwork-hackers-target-123.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</title>
-      <link>https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html</link>
-      <description>Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
-
-A specially crafted email can run malicious JavaScript in the reader&amp;apos;s webmail session when it is opened and certain other interaction conditions are met.
-
-The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects</description>
-      <pubDate>Mon, 07 Dec 2026 11:46:21 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned</title>
-      <link>https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html</link>
-      <description>Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.
-
-The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication.
-
-At a high level, the issue allows authorization rules on the API to be bypassed,</description>
-      <pubDate>Mon, 07 Dec 2026 11:12:14 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
-      <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
-      <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week&amp;apos;s U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
-
-&amp;quot;The weaknesses are in the underlying mathematics and have always existed,&amp;quot; the companies said. According to</description>
-      <pubDate>Sat, 05 Dec 2026 23:42:30 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
-      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
-      <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
-
-The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.</description>
-      <pubDate>Sat, 05 Dec 2026 22:58:53 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
-      <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
-      <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
-
-From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA&amp;apos;s key in the chain, not a</description>
-      <pubDate>Sat, 05 Dec 2026 16:47:01 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>The State of Cybersecurity in the Age of AI</title>
-      <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
-      <description>Insights and innovations from the companies shaping what comes next
-
-Featuring:
-
-Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations</description>
-      <pubDate>Sat, 05 Dec 2026 16:46:48 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
-      <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
-
-The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
-
-
-  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which</description>
-      <pubDate>Sat, 05 Dec 2026 16:34:59 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Commercial iPhone Spyware UltraMob Went Undetected on Apple&amp;apos;s App Store for Six Months</title>
-      <link>https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</link>
-      <description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.
-
-The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics</description>
-      <pubDate>Sat, 05 Dec 2026 11:25:22 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
-      <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.
-
-The vulnerabilities are listed below -
-
-
-  CVE-2026-80325 (CVSS score: 9.3)</description>
-      <pubDate>Sat, 05 Dec 2026 11:21:09 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Friday Squid Blogging: Giant Squid in Newfoundland</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html</link>
-      <description>&amp;lt;p&amp;gt;The two have an &amp;lt;a href=&amp;quot;https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615&amp;quot;&amp;gt;interesting history&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;As usual, you can also use this squid post to talk about the security stories in the news that I haven&amp;amp;#8217;t covered.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html&amp;quot;&amp;gt;Blog moderation policy.&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 04 Dec 2026 22:03:12 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>squid</category>
     </item>
   </channel>
 </rss>
