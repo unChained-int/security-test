@@ -5,9 +5,70 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:09:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:36:07 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</title>
+      <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
+      <description>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
+
+It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their</description>
+      <pubDate>Sat, 12 Dec 2026 17:18:35 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
+      <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
+      <description>A breach of HashiCorp&amp;apos;s HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a &amp;quot;small subset&amp;quot; and said it has told them directly.
+
+HCP Terraform is the company&amp;apos;s hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for</description>
+      <pubDate>Sat, 12 Dec 2026 16:23:27 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
+      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
+      <description>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
+
+On one server, the first command came about a second after the server compiled the attackers&amp;apos; code, and the searching ran for the next 21 minutes. The company does not say whether any of the</description>
+      <pubDate>Sat, 12 Dec 2026 15:40:06 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</title>
+      <link>https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</link>
+      <description>&amp;lt;p&amp;gt;The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/&amp;quot;&amp;gt;AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Sat, 12 Dec 2026 10:06:50 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Artificial Intelligence</category>
+      <category>Vulnerabilities</category>
+      <category>AI</category>
+      <category>bug bounty program</category>
+      <category>GitHub</category>
+    </item>
+    <item>
+      <title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
+      <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
+      <description>Attackers suspected of belonging to Russia&amp;apos;s Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+
+Because the code arrives from the operators, the backdoor&amp;apos;s behavior is set after infection rather than being fixed in the file.
+
+The company&amp;apos;s threat</description>
+      <pubDate>Sat, 12 Dec 2026 15:14:28 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean</title>
       <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html</link>
@@ -161,6 +222,7 @@ The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys 
       <source url="https://www.securityweek.com/feed">SecurityWeek</source>
       <category>Data Breaches</category>
       <category>data breach</category>
+      <category>Featured</category>
       <category>GitHub</category>
     </item>
     <item>
@@ -310,6 +372,7 @@ That information sat in the company&amp;apos;s</description>
       <source url="https://www.securityweek.com/feed">SecurityWeek</source>
       <category>Vulnerabilities</category>
       <category>exploited</category>
+      <category>Featured</category>
       <category>Palo Alto Networks</category>
       <category>PAN-OS</category>
       <category>vulnerability</category>
@@ -366,19 +429,6 @@ That&amp;apos;s according to new findings from Google Threat Intelligence Group 
       <category>IIS</category>
       <category>vulnerability</category>
       <category>Zero-Day</category>
-    </item>
-    <item>
-      <title>Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</title>
-      <link>https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</link>
-      <description>&amp;lt;p&amp;gt;The information of White House personnel, federal judges and congressional staff was compromised.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/&amp;quot;&amp;gt;Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</guid>
-      <dc:creator>Associated Press</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Data Breaches</category>
-      <category>data breach</category>
-      <category>FBI</category>
     </item>
     <item>
       <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
@@ -1149,52 +1199,6 @@ Its Australian parent company, Megaport, halted trading in its</description>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool</title>
-      <link>https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/</link>
-      <description>The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands</description>
-      <pubDate>Tue, 08 Dec 2026 12:15:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>What Apple Knows About Its Users</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html</link>
-      <description>&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://8rank.ai/game/apple-intelligence-personal-knowledge-graph&amp;quot;&amp;gt;Interesting&amp;lt;/a&amp;gt;:&amp;lt;/p&amp;gt;
-&amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?...&amp;lt;/p&amp;gt;&amp;lt;/blockquote&amp;gt;</description>
-      <pubDate>Tue, 08 Dec 2026 12:07:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>Apple</category>
-      <category>data collection</category>
-      <category>LLM</category>
-    </item>
-    <item>
-      <title>5 AI Attacks of 2026: What to Test on Your Website Now</title>
-      <link>https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</link>
-      <description>TL;DR
-
-
-  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.
-  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.
-  See what your web app exposes. Start your 30-day free trial →
-
-The systems in these attacks were familiar:</description>
-      <pubDate>Tue, 08 Dec 2026 17:09:46 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Woolworths Australia Website Offline Following Suspected Cyber Incident</title>
-      <link>https://www.infosecurity-magazine.com/news/woolworths-australia-website/</link>
-      <description>Woolworths has taken its website offline and paused its loyalty program following a suspected cyber-attack, with investigations ongoing</description>
-      <pubDate>Tue, 08 Dec 2026 11:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/woolworths-australia-website/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
     </item>
   </channel>
 </rss>
