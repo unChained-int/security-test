@@ -5,9 +5,75 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:43:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:46:08 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Insurance Sector&amp;apos;s Cybersecurity Challenges Spiral Amid Spate of Attacks</title>
+      <link>https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks</link>
+      <description>Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.</description>
+      <pubDate>Wed, 16 Dec 2026 22:23:17 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks</guid>
+      <dc:creator>Jai Vijayan</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>RandReaper UEFI Wiper Targets Israeli Security Ecosystem</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem</link>
+      <description>An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.</description>
+      <pubDate>Wed, 16 Dec 2026 20:38:20 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem</guid>
+      <dc:creator>Alexander Culafi</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>New Linux &amp;apos;Dirty Wrap&amp;apos; Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
+      <link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
+      <description>A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.
+
+The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to</description>
+      <pubDate>Thu, 17 Dec 2026 00:56:51 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</title>
+      <link>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</link>
+      <description>A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.
+
+Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.
+
+The company said it learned of the attacks in</description>
+      <pubDate>Thu, 17 Dec 2026 00:19:03 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</title>
+      <link>https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html</link>
+      <description>Germany&amp;apos;s Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets.
+
+The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the</description>
+      <pubDate>Wed, 16 Dec 2026 22:30:55 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</title>
+      <link>https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</link>
+      <description>Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project&amp;apos;s maintainers disclosed this week.
+
+The access issue has been mitigated, and the maintainers do not believe users need to take any action.
+
+The project&amp;apos;s own checks have turned up no tampered artifacts</description>
+      <pubDate>Wed, 16 Dec 2026 22:26:17 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>Oracle Patches Database Bug That Went Unnoticed Since 2002</title>
       <link>https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/</link>
@@ -113,11 +179,11 @@ The backdoor, according to Bitdefender, has been detected in two intrusions at a
     <item>
       <title>Two Redis Engineers&amp;apos; GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key</title>
       <link>https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html</link>
-      <description>An attacker used two Redis engineers&amp;apos; GitHub accounts on Monday to push secret-dumping workflows to nine of Redis&amp;apos;s code repositories, according to two security firms.
+      <description>An attacker used two Redis engineers&amp;apos; GitHub accounts on Monday to push secret-dumping workflows to nine of Redis&amp;apos;s code repositories, according to two security firms. Redis confirmed the attack on December 16.
 
 Two of those workflows reached for the part of Redis&amp;apos;s build system that holds the key used to sign its Linux software packages.
 
-Whether the attacker obtained any secret is unresolved. No tampered software release has turned</description>
+The attacker did obtain secrets. In a statement</description>
       <pubDate>Wed, 16 Dec 2026 18:24:08 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
@@ -386,7 +452,7 @@ The vulnerabilities are listed below -
     <item>
       <title>IBM Resets PQC Timeline, Moves Trust Roots Up</title>
       <link>https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</link>
-      <description>Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.</description>
+      <description>Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.</description>
       <pubDate>Tue, 15 Dec 2026 22:23:42 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</guid>
       <dc:creator>Jeffrey Schwartz</dc:creator>
@@ -1124,66 +1190,6 @@ Affected customers were notified yesterday, when the Microsoft-owned developer p
 That information sat in the company&amp;apos;s</description>
       <pubDate>Fri, 11 Dec 2026 17:30:03 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw</title>
-      <link>https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/</link>
-      <description>Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS</description>
-      <pubDate>Fri, 11 Dec 2026 11:20:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit</title>
-      <link>https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</link>
-      <description>A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.
-
-That&amp;apos;s according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting</description>
-      <pubDate>Fri, 11 Dec 2026 14:49:37 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds</title>
-      <link>https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/</link>
-      <description>ISC2 has found that 25% of organizations have experienced cybersecurity layoffs in the past year, with AI viewed as a major contributing factor</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
-      <link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
-      <description>GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.
-
-The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization&amp;apos;s own server and follows that link</description>
-      <pubDate>Fri, 11 Dec 2026 13:43:21 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Thai Opposition Leader&amp;apos;s iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates</title>
-      <link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
-      <description>The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto&amp;apos;s Citizen Lab said in a report published yesterday.
-
-Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the</description>
-      <pubDate>Fri, 11 Dec 2026 12:49:57 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
-      <link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
-      <description>Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.
-
-&amp;quot;As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential</description>
-      <pubDate>Fri, 11 Dec 2026 12:36:30 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
