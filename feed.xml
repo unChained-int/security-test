@@ -5,9 +5,186 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:25:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:48:04 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
+      <link>https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</link>
+      <description>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
+
+One privately reported exploit, reproduced by the Node.js project&amp;apos;s security team, went further and ran code on the server.
+
+The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart</description>
+      <pubDate>Fri, 18 Dec 2026 01:18:21 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
+      <description>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.
+
+What&amp;apos;s interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.</description>
+      <pubDate>Fri, 18 Dec 2026 00:25:47 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>PHP Security Updates Resolve Critical Code Execution Vulnerabilities</title>
+      <link>https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/</link>
+      <description>&amp;lt;p&amp;gt;The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/&amp;quot;&amp;gt;PHP Security Updates Resolve Critical Code Execution Vulnerabilities&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 18:35:51 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>Patch</category>
+      <category>PHP</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>PHP Releases Patches Fixing New Series of Critical Vulnerabilities</title>
+      <link>https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/</link>
+      <description>A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language</description>
+      <pubDate>Thu, 17 Dec 2026 15:05:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes</title>
+      <link>https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/</link>
+      <description>Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer</description>
+      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</title>
+      <link>https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</link>
+      <description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP&amp;apos;s Apache module since 2003 and 2005, according to the advisories published today.
+
+Where a server&amp;apos;s setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been</description>
+      <pubDate>Thu, 17 Dec 2026 20:25:00 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
+      <link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
+      <description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.
+
+At the heart of the attack lie AI agent skills,</description>
+      <pubDate>Thu, 17 Dec 2026 20:19:19 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Redis Development Systems Hacked, Customer Data Exposed</title>
+      <link>https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</link>
+      <description>&amp;lt;p&amp;gt;A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/&amp;quot;&amp;gt;Redis Development Systems Hacked, Customer Data Exposed&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 14:41:17 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>data breach</category>
+      <category>Redis</category>
+    </item>
+    <item>
+      <title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title>
+      <link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link>
+      <description>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.
+
+Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.
+
+Ethereum&amp;apos;s developers are</description>
+      <pubDate>Thu, 17 Dec 2026 19:54:20 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Redis Swaps Signing Key After Attack on Its Build Systems</title>
+      <link>https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/</link>
+      <description>Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups</description>
+      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
+      <link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
+      <description>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.
+
+Researchers at the University of Toronto&amp;apos;s Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.
+
+Candiru is an Israeli company that sells</description>
+      <pubDate>Thu, 17 Dec 2026 19:21:19 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>ARTEX-Like Frameworks Account for Third of Critical Incidents</title>
+      <link>https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/</link>
+      <description>ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX</description>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Hackers Abuse jsDelivr and Lowe&amp;apos;s CDNs to Deploy WebRTC Payment Card Skimmers</title>
+      <link>https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</link>
+      <description>Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).
+
+&amp;quot;It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,&amp;quot; Reflectiz security researcher Or Sahar said. &amp;quot;The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.</description>
+      <pubDate>Thu, 17 Dec 2026 18:27:41 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
+      <link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link>
+      <description>AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&amp;amp;nbsp;
+
+On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of</description>
+      <pubDate>Thu, 17 Dec 2026 18:10:00 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
+      <link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
+      <description>&amp;lt;p&amp;gt;Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/&amp;quot;&amp;gt;US Justice Department Reportedly Hacked via NemesIIS Vulnerability&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Government</category>
+      <category>Vulnerabilities</category>
+      <category>data breach</category>
+      <category>DOJ</category>
+      <category>Featured</category>
+      <category>Justice Department</category>
+    </item>
+    <item>
+      <title>Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations</title>
+      <link>https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/</link>
+      <description>Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems</description>
+      <pubDate>Thu, 17 Dec 2026 12:30:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
     <item>
       <title>New Cryptanalytic Results Against ECC</title>
       <link>https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html</link>
@@ -38,6 +215,17 @@
       <category>IIS2Bleed</category>
       <category>Microsoft</category>
       <category>vulnerability</category>
+    </item>
+    <item>
+      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini&amp;apos;s Child Privacy Violations</title>
+      <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
+      <description>Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
+
+The FTC said the settlement is the largest amount ever obtained for a violation of the Children&amp;apos;s Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling</description>
+      <pubDate>Thu, 17 Dec 2026 17:00:39 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
       <title>N0n Group Makes Up Quarter of Ransomware Attacks in November</title>
@@ -84,7 +272,9 @@
 
 The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.
 
-&amp;quot;These releases are part of PHP&amp;apos;s regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,&amp;quot; the</description>
+UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.
+
+&amp;quot;These releases are part of PHP&amp;apos;s</description>
       <pubDate>Thu, 17 Dec 2026 14:17:35 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
@@ -365,23 +555,6 @@ The attacker did obtain secrets. In a statement</description>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>Trend Micro Hacked via NemesIIS Vulnerability</title>
-      <link>https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/</link>
-      <description>&amp;lt;p&amp;gt;Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/&amp;quot;&amp;gt;Trend Micro Hacked via NemesIIS Vulnerability&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 12:30:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Data Breaches</category>
-      <category>data breach</category>
-      <category>exploited</category>
-      <category>Featured</category>
-      <category>NemesIIS</category>
-      <category>Trend Micro</category>
-      <category>vulnerability</category>
-    </item>
-    <item>
       <title>Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked</title>
       <link>https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/</link>
       <description>Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack</description>
@@ -422,23 +595,6 @@ Every single person and company I’ve talked to with frontier access is staring
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
-      <link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
-      <description>&amp;lt;p&amp;gt;Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/&amp;quot;&amp;gt;Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Data Breaches</category>
-      <category>Allstate</category>
-      <category>Athene</category>
-      <category>data breach</category>
-      <category>Featured</category>
-      <category>insurance</category>
-      <category>MetLife</category>
-    </item>
-    <item>
       <title>GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images</title>
       <link>https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html</link>
       <description>GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
@@ -450,20 +606,6 @@ The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions 
       <guid isPermaLink="true">https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</title>
-      <link>https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</link>
-      <description>&amp;lt;p&amp;gt;CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/&amp;quot;&amp;gt;Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 11:18:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>exploited</category>
-      <category>SAP</category>
-      <category>vulnerability</category>
     </item>
     <item>
       <title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</title>
@@ -991,154 +1133,6 @@ The malware gave a potential attacker a way into an affected computer, and the c
       <pubDate>Mon, 14 Dec 2026 10:15:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
-      <link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
-      <description>Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.
-
-&amp;quot;In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)</description>
-      <pubDate>Mon, 14 Dec 2026 15:33:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</title>
-      <link>https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</link>
-      <description>The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.
-
-&amp;quot;Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner</description>
-      <pubDate>Mon, 14 Dec 2026 14:58:23 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Scores of US Government Sites Compromised by NemesIIS and ARTEX</title>
-      <link>https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/</link>
-      <description>A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX</description>
-      <pubDate>Mon, 14 Dec 2026 08:57:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
-      <link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
-      <description>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.
-
-The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability</description>
-      <pubDate>Mon, 14 Dec 2026 13:27:25 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches</title>
-      <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
-      <description>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.
-
-&amp;quot;Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should</description>
-      <pubDate>Mon, 14 Dec 2026 13:18:35 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Proofpoint Launches Offer of $320 million  of Additional 8.500% Senior Secured Notes due 2031</title>
-      <link>https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes</link>
-      <description/>
-      <pubDate>Mon, 14 Dec 2026 04:14:04 +0000</pubDate>
-      <guid isPermaLink="true">https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes</guid>
-      <source url="https://www.proofpoint.com/us/rss.xml">Proofpoint News Feed</source>
-    </item>
-    <item>
-      <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
-      <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
-      <description>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&amp;amp;nbsp; Tibetan organizations with an aim to deliver the Sliver implant.
-
-The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,</description>
-      <pubDate>Sun, 13 Dec 2026 11:44:43 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</title>
-      <link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
-      <description>A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
-
-It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their</description>
-      <pubDate>Sat, 12 Dec 2026 17:18:35 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
-      <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
-      <description>A breach of HashiCorp&amp;apos;s HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a &amp;quot;small subset&amp;quot; and said it has told them directly.
-
-HCP Terraform is the company&amp;apos;s hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for</description>
-      <pubDate>Sat, 12 Dec 2026 16:23:27 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
-      <link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
-      <description>Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
-
-On one server, the first command came about a second after the server compiled the attackers&amp;apos; code, and the searching ran for the next 21 minutes. The company does not say whether any of the</description>
-      <pubDate>Sat, 12 Dec 2026 15:40:06 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
-      <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
-      <description>Attackers suspected of belonging to Russia&amp;apos;s Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
-
-Because the code arrives from the operators, the backdoor&amp;apos;s behavior is set after infection rather than being fixed in the file.
-
-The company&amp;apos;s threat</description>
-      <pubDate>Sat, 12 Dec 2026 15:14:28 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html</link>
-      <description>&amp;lt;p&amp;gt;Nice &amp;lt;a href=&amp;quot;https://www.surfer.com/news/giant-squid-antarctic-photos&amp;quot;&amp;gt;photo&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;As usual, you can also use this squid post to talk about the security stories in the news that I haven&amp;amp;#8217;t covered.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html&amp;quot;&amp;gt;Blog moderation policy.&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 11 Dec 2026 22:06:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>squid</category>
-    </item>
-    <item>
-      <title>International Police Take Down Chaos Ransomware, Arrest 4</title>
-      <link>https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4</link>
-      <description>It&amp;apos;s the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.</description>
-      <pubDate>Fri, 11 Dec 2026 21:13:30 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4</guid>
-      <dc:creator>Nate Nelson</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
-      <link>https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys</link>
-      <description>The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.</description>
-      <pubDate>Fri, 11 Dec 2026 18:26:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys</guid>
-      <dc:creator>Rob Wright</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
   </channel>
 </rss>
