@@ -5,9 +5,184 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:44:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:25:07 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>New Cryptanalytic Results Against ECC</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html</link>
+      <description>&amp;lt;p&amp;gt;Eike Kiltz, a human cryptographer, just published a &amp;lt;a href=&amp;quot;https://hexagonmath.org/pdf/2612.03048v1&amp;quot;&amp;gt;new cryptanalytic result&amp;lt;/a&amp;gt; against ECC. He improved on &amp;lt;a href=&amp;quot;https://hexagonmath.org/pdf/2612.02490v1&amp;quot;&amp;gt;another cryptanalytic result&amp;lt;/a&amp;gt;, published by Kaiya Zhang, another human cryptographer, just a day earlier.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Thomas Ptacek&amp;amp;#8217;s &amp;lt;a href=&amp;quot;https://news.ycombinator.com/item?id=50926820&amp;quot;&amp;gt;comments&amp;lt;/a&amp;gt;:&amp;lt;/p&amp;gt;
+&amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;If this holds this is a huge result. The constant factor in Zhang&amp;amp;#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&amp;amp;#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&amp;amp;#8217;d be in &amp;amp;#8220;P-256 and secp256k1 are dead&amp;amp;#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated...&amp;lt;/p&amp;gt;&amp;lt;/blockquote&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 12:06:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html</guid>
+      <dc:creator>Bruce Schneier</dc:creator>
+      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
+      <category>Uncategorized</category>
+      <category>algorithms</category>
+      <category>cryptanalysis</category>
+      <category>cryptography</category>
+    </item>
+    <item>
+      <title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
+      <link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
+      <description>&amp;lt;p&amp;gt;Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/&amp;quot;&amp;gt;Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 11:53:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>exploited</category>
+      <category>IIS</category>
+      <category>IIS2Bleed</category>
+      <category>Microsoft</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>N0n Group Makes Up Quarter of Ransomware Attacks in November</title>
+      <link>https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</link>
+      <description>NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November</description>
+      <pubDate>Thu, 17 Dec 2026 11:20:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title>
+      <link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link>
+      <description>&amp;lt;p&amp;gt;Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/&amp;quot;&amp;gt;Abbott Data Breach Reportedly Impacts 14.5 Million People&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:54:33 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>Abbott</category>
+      <category>data breach</category>
+      <category>Featured</category>
+    </item>
+    <item>
+      <title>Code Execution Flaw in Cisco Firewalls Exploited in Attacks</title>
+      <link>https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</link>
+      <description>&amp;lt;p&amp;gt;CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/&amp;quot;&amp;gt;Code Execution Flaw in Cisco Firewalls Exploited in Attacks&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 10:37:49 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>Cisco</category>
+      <category>exploited</category>
+      <category>Featured</category>
+      <category>firewall</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17</title>
+      <link>https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html</link>
+      <description>The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.
+
+The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.
+
+&amp;quot;These releases are part of PHP&amp;apos;s regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,&amp;quot; the</description>
+      <pubDate>Thu, 17 Dec 2026 14:17:35 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html</link>
+      <description>Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.
+
+The appliances filter an organization&amp;apos;s email. The company has released a patch and said it has &amp;quot;identified exploitation activity affecting a limited number of ESG appliances.&amp;quot;
+
+The flaw, tracked</description>
+      <pubDate>Thu, 17 Dec 2026 14:06:28 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing</title>
+      <link>https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html</link>
+      <description>Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.
+
+The activity, observed by Proofpoint between November 2025 and September 2026, revolves</description>
+      <pubDate>Thu, 17 Dec 2026 14:00:11 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>ICO Fines NHS Dumfries &amp;amp; Galloway After 4.7TB Data Theft</title>
+      <link>https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/</link>
+      <description>The ICO has fined NHS Dumfries &amp;amp; Galloway following the theft of personal data on nearly half a million people</description>
+      <pubDate>Thu, 17 Dec 2026 08:23:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools</title>
+      <link>https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html</link>
+      <description>Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.
+
+Files copied from the system&amp;apos;s databases are believed to include employees&amp;apos; phone numbers and text communications. The department has taken the system offline and says it was already being retired.
+
+&amp;quot;The incident that</description>
+      <pubDate>Thu, 17 Dec 2026 13:31:26 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</title>
+      <link>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</link>
+      <description>Attackers are exploiting a critical vulnerability in Drupal&amp;apos;s core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.
+
+The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached</description>
+      <pubDate>Thu, 17 Dec 2026 12:44:15 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>UAE, Saudi Institutions Targeted by Hackers for Hire</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire</link>
+      <description>A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.</description>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire</guid>
+      <dc:creator>Nate Nelson</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
+      <link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
+      <description>&amp;lt;p&amp;gt;The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/&amp;quot;&amp;gt;Irregular Bags $200 Million at $1.5 Billion Valuation&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Thu, 17 Dec 2026 05:31:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</guid>
+      <dc:creator>SecurityWeek News</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Artificial Intelligence</category>
+      <category>Cybersecurity Funding</category>
+      <category>AI</category>
+      <category>funding</category>
+      <category>Irregular</category>
+    </item>
+    <item>
+      <title>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
+      <description>A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.
+
+Patches for the vulnerability</description>
+      <pubDate>Thu, 17 Dec 2026 10:46:22 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>Insurance Sector&amp;apos;s Cybersecurity Challenges Spiral Amid Spate of Attacks</title>
       <link>https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks</link>
@@ -291,18 +466,6 @@ The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions 
       <category>vulnerability</category>
     </item>
     <item>
-      <title>Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</title>
-      <link>https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</link>
-      <description>&amp;lt;p&amp;gt;The cyberattacks across the country hit several states’ unemployment insurance portals. &amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/&amp;quot;&amp;gt;Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 11:08:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</guid>
-      <dc:creator>Associated Press</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Government</category>
-      <category>US</category>
-    </item>
-    <item>
       <title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</title>
       <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
       <description>Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.
@@ -324,44 +487,12 @@ The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relat
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
     </item>
     <item>
-      <title>CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</title>
-      <link>https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</link>
-      <description>&amp;lt;p&amp;gt;The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/&amp;quot;&amp;gt;CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 09:30:43 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>CISA KEV</category>
-      <category>exploited</category>
-      <category>OnlyOffice</category>
-      <category>vulnerability</category>
-      <category>Zero-Day</category>
-    </item>
-    <item>
       <title>Crypto Attacks Triple to Hit $9bn in Losses</title>
       <link>https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/</link>
       <description>TRM Labs says hackers stole a record $9bn in cryptocurrency in 2026</description>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/crypto-attacks-triple-to-hit-9bn/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</title>
-      <link>https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</link>
-      <description>&amp;lt;p&amp;gt;A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/&amp;quot;&amp;gt;Critical VMware vCenter Flaw Exploited in AI-Assisted Attack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 08:18:44 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>AI</category>
-      <category>exploited</category>
-      <category>Featured</category>
-      <category>VMware</category>
-      <category>vulnerability</category>
     </item>
     <item>
       <title>New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</title>
@@ -484,19 +615,6 @@ The vulnerabilities are listed below -
       <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers</guid>
       <dc:creator>Elizabeth Montalbano</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
-      <link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
-      <description>&amp;lt;p&amp;gt;Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/&amp;quot;&amp;gt;Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Artificial Intelligence</category>
-      <category>Cybersecurity Funding</category>
-      <category>funding</category>
     </item>
     <item>
       <title>Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs</title>
@@ -1021,177 +1139,6 @@ The company&amp;apos;s threat</description>
       <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys</guid>
       <dc:creator>Rob Wright</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>GitHub Tightens Security for Development Workflows, but Threats Persist</title>
-      <link>https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist</link>
-      <description>GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.</description>
-      <pubDate>Fri, 11 Dec 2026 18:24:17 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist</guid>
-      <dc:creator>Robert Lemos</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</link>
-      <description>Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
-
-The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve</description>
-      <pubDate>Fri, 11 Dec 2026 22:11:37 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>This Week in Tech: AI Coworkers, Delivery Robots, and Data Breaches</title>
-      <link>https://www.techrepublic.com/article/this-week-in-tech-ai-coworkers-delivery-robots-and-data-breaches/</link>
-      <description>&amp;lt;p&amp;gt;See what you missed in Daily Tech Insider from Dec. 7–11.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.techrepublic.com/article/this-week-in-tech-ai-coworkers-delivery-robots-and-data-breaches/&amp;quot;&amp;gt;This Week in Tech: AI Coworkers, Delivery Robots, and Data Breaches&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.techrepublic.com&amp;quot;&amp;gt;TechRepublic&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 11 Dec 2026 15:01:36 +0000</pubDate>
-      <guid isPermaLink="true">https://www.techrepublic.com/article/this-week-in-tech-ai-coworkers-delivery-robots-and-data-breaches/</guid>
-      <dc:creator>TechRepublic Staff</dc:creator>
-      <source url="https://www.techrepublic.com/rssfeeds/topic/cybersecurity/">Cybersecurity Archives - TechRepublic</source>
-      <category>AI</category>
-      <category>AI Governance &amp;amp; Policy</category>
-      <category>Amazon</category>
-      <category>Apple</category>
-      <category>Cybersecurity</category>
-      <category>Data Security</category>
-      <category>Digital Media</category>
-      <category>Enterprise Software</category>
-      <category>Google</category>
-      <category>Government IT</category>
-      <category>iOS</category>
-      <category>Meta</category>
-      <category>Microsoft</category>
-      <category>Privacy</category>
-      <category>Robotics</category>
-      <category>Storage</category>
-      <category>Weekly Roundup</category>
-      <category>Windows</category>
-      <category>ai safety testing</category>
-      <category>amazon delivery robots</category>
-      <category>australia post breach</category>
-      <category>Daily Tech Insider</category>
-      <category>exchange zero-day</category>
-      <category>gemini minis</category>
-      <category>kodak microfilm</category>
-      <category>nano banana 3</category>
-      <category>Newsletter Roundup</category>
-      <category>niantic spatial</category>
-      <category>rivian d2</category>
-      <category>whatsapp scam alert</category>
-    </item>
-    <item>
-      <title>Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers</title>
-      <link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
-      <description>Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
-
-The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.
-
-The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents</description>
-      <pubDate>Fri, 11 Dec 2026 19:07:18 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch</title>
-      <link>https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/</link>
-      <description>Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle</description>
-      <pubDate>Fri, 11 Dec 2026 13:15:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</title>
-      <link>https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</link>
-      <description>Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name &amp;quot;Enigmoss&amp;quot; -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange&amp;apos;s domains are seized or sanctioned.</description>
-      <pubDate>Fri, 11 Dec 2026 13:07:34 +0000</pubDate>
-      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</guid>
-      <dc:creator>BrianKrebs</dc:creator>
-      <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
-      <category>A Little Sunshine</category>
-      <category>Breadcrumbs</category>
-      <category>Latest Warnings</category>
-      <category>Ne&amp;apos;er-Do-Well News</category>
-      <category>Russia&amp;apos;s War on Ukraine</category>
-      <category>Web Fraud 2.0</category>
-      <category>Certa Payments</category>
-      <category>Cryptomus</category>
-      <category>DomainTools.com</category>
-      <category>Enigmoss</category>
-      <category>Eranet International Ltd</category>
-      <category>Global Domain Group LLC</category>
-      <category>Heleket</category>
-      <category>Richard Sanders</category>
-      <category>Tavrion</category>
-      <category>TRM Labs</category>
-      <category>Xeltox Enterprises</category>
-    </item>
-    <item>
-      <title>Inside Pentera Apps: How an AI Agent Reasons Through an Attack</title>
-      <link>https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html</link>
-      <description>Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.
-
-But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.
-
-The investigation was part of a 202-minute assessment by Pentera</description>
-      <pubDate>Fri, 11 Dec 2026 18:10:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Stealing Cryptocurrency Using Look-Alike Addresses</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html</link>
-      <description>&amp;lt;p&amp;gt;One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&amp;amp;#8217;ve lost the money.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&amp;amp;#8217;ve given money to. If I can slip an account that looks almost identical to an account you&amp;amp;#8217;re used to paying, then you might accidentally pay that account instead of the account you intend to pay.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The way this works in practice is that scammers find accounts that repeatedly send payments to particular wallets&amp;amp;#8212;this is cryptocurrency, remember, so there is no transaction privacy, only anonymity&amp;amp;#8212;and send worthless transactions to potential victims from look-alike accounts, hoping that the victim will make the mistake...&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 11 Dec 2026 12:04:04 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>cryptocurrency</category>
-      <category>scams</category>
-      <category>theft</category>
-    </item>
-    <item>
-      <title>Microsoft Proposes 5 AI Safeguards — IT Teams Can Get a Head Start</title>
-      <link>https://www.techrepublic.com/article/news-microsoft-ai-safeguards-it-teams/</link>
-      <description>&amp;lt;p&amp;gt;Microsoft wants tougher AI safety rules, but IT teams can already tighten agent permissions, strengthen oversight and prepare for unauthorized activity.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.techrepublic.com/article/news-microsoft-ai-safeguards-it-teams/&amp;quot;&amp;gt;Microsoft Proposes 5 AI Safeguards — IT Teams Can Get a Head Start&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.techrepublic.com&amp;quot;&amp;gt;TechRepublic&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 11 Dec 2026 12:01:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.techrepublic.com/article/news-microsoft-ai-safeguards-it-teams/</guid>
-      <dc:creator>TechRepublic Staff</dc:creator>
-      <source url="https://www.techrepublic.com/rssfeeds/topic/cybersecurity/">Cybersecurity Archives - TechRepublic</source>
-      <category>AI Governance &amp;amp; Policy</category>
-      <category>Artificial Intelligence</category>
-      <category>Cybersecurity</category>
-      <category>IT Management</category>
-      <category>Microsoft</category>
-      <category>News</category>
-      <category>access controls</category>
-      <category>ai agents</category>
-      <category>AI governance</category>
-      <category>AI safeguards</category>
-      <category>ai security</category>
-      <category>identity management</category>
-      <category>incident response</category>
-    </item>
-    <item>
-      <title>GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories</title>
-      <link>https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</link>
-      <description>The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.
-
-Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.
-
-That information sat in the company&amp;apos;s</description>
-      <pubDate>Fri, 11 Dec 2026 17:30:03 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
   </channel>
 </rss>
