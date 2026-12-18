@@ -5,9 +5,43 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:38:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:37:13 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack</title>
+      <link>https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack</link>
+      <description>Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA&amp;apos;s Known Exploited Vulnerabilities catalog.</description>
+      <pubDate>Fri, 18 Dec 2026 18:38:26 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack</guid>
+      <dc:creator>Alexander Culafi</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
+      <link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
+      <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
+
+&amp;quot;SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,&amp;quot; Elastic Security Labs researchers Daniel Stepanic and Jia</description>
+      <pubDate>Fri, 18 Dec 2026 23:15:31 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
+      <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
+
+The list of exploited vulnerabilities is below -
+
+
+  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and</description>
+      <pubDate>Fri, 18 Dec 2026 23:14:35 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>Time to Ownership Is Your Largest Hidden Delay in Reducing Risk</title>
       <link>https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk</link>
@@ -309,10 +343,10 @@ The vulnerabilities are listed below -
     </item>
     <item>
       <title>LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean</link>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean</link>
       <description>한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.</description>
       <pubDate>Thu, 17 Dec 2026 22:55:02 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean</guid>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean</guid>
       <dc:creator>Robert Lemos</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
@@ -1100,39 +1134,6 @@ Successful exploitation of the flaw</description>
       <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</title>
-      <link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
-      <description>Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.
-
-The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution.
-
-&amp;quot;Named NemesIIS Autohunt by its authors, the worm is designed to discover,</description>
-      <pubDate>Tue, 15 Dec 2026 14:57:30 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes</title>
-      <link>https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html</link>
-      <description>Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that&amp;apos;s designed to steal banking credentials from Banco do Brasil corporate customers.
-
-The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking</description>
-      <pubDate>Tue, 15 Dec 2026 14:16:42 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>US Government Agencies Hit by AI-Driven NemesIIS Attacks</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks</link>
-      <description>The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.</description>
-      <pubDate>Mon, 14 Dec 2026 22:32:08 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks</guid>
-      <dc:creator>Jai Vijayan</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
   </channel>
 </rss>
