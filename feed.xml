@@ -5,9 +5,166 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:00:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:24 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Critical Ping Identity Vulnerability Exploited in Attacks</title>
+      <link>https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/</link>
+      <description>&amp;lt;p&amp;gt;An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/&amp;quot;&amp;gt;Critical Ping Identity Vulnerability Exploited in Attacks&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Fri, 18 Dec 2026 11:41:57 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>exploited</category>
+      <category>Ping Identity</category>
+      <category>PingAM</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</title>
+      <link>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</link>
+      <description>The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.
+
+Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.
+
+The fixes are in versions 9.2.17 and 10.2.2, released on</description>
+      <pubDate>Fri, 18 Dec 2026 16:43:35 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Second Anthropic-Found Drupal Flaw Comes Under Attack</title>
+      <link>https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</link>
+      <description>&amp;lt;p&amp;gt;CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/&amp;quot;&amp;gt;Second Anthropic-Found Drupal Flaw Comes Under Attack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Fri, 18 Dec 2026 11:04:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>Drupal</category>
+      <category>exploited</category>
+      <category>vulnerability</category>
+      <category>Zero-Day</category>
+    </item>
+    <item>
+      <title>Employee Readiness for AI Cyber Threats Falls Short</title>
+      <link>https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/</link>
+      <description>A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks</description>
+      <pubDate>Fri, 18 Dec 2026 09:45:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>Barracuda Warns of Third Exploited ESG Vulnerability Since November</title>
+      <link>https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</link>
+      <description>&amp;lt;p&amp;gt;Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/&amp;quot;&amp;gt;Barracuda Warns of Third Exploited ESG Vulnerability Since November&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Fri, 18 Dec 2026 09:12:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>Barracuda</category>
+      <category>exploited</category>
+      <category>Featured</category>
+      <category>vulnerability</category>
+      <category>Zero-Day</category>
+    </item>
+    <item>
+      <title>SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</title>
+      <link>https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/</link>
+      <description>&amp;lt;p&amp;gt;An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/&amp;quot;&amp;gt;SonicWall Fixes SMA 1000 Flaw After Suspected Attacks&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Fri, 18 Dec 2026 09:06:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>exploited</category>
+      <category>SonicWall</category>
+      <category>vulnerability</category>
+      <category>Zero-Day</category>
+    </item>
+    <item>
+      <title>CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in</description>
+      <pubDate>Fri, 18 Dec 2026 14:26:08 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
+      <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
+      <description>An attacker used a stolen developer token to push unreviewed code to one of 1Password&amp;apos;s production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
+
+The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
+
+The company disclosed the theft on</description>
+      <pubDate>Fri, 18 Dec 2026 11:34:58 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
+      <description>Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp;amp;amp; WHM in &amp;quot;limited, targeted attacks,&amp;quot; Acronis, the backup and data protection company, said this week.
+
+Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is</description>
+      <pubDate>Fri, 18 Dec 2026 11:30:54 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+      <description>ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
+
+Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
+
+&amp;quot;</description>
+      <pubDate>Fri, 18 Dec 2026 10:51:43 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</title>
+      <link>https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</link>
+      <description>SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that&amp;apos;s believed to have witnessed exploitation attempts in the wild.
+
+The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+
+&amp;quot;The management console REST API of SonicWall SMA 1000 Series appliances</description>
+      <pubDate>Fri, 18 Dec 2026 10:51:26 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</title>
+      <link>https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</link>
+      <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.
+
+The vulnerabilities are listed below -
+
+
+  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA</description>
+      <pubDate>Fri, 18 Dec 2026 10:48:19 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>Abbott Suffers 14M+ Data Breach &amp;amp;amp; Class 1 Device Recall</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall</link>
@@ -364,21 +521,6 @@ The module gives applications a web interface to site content, and only sites wi
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
-      <title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
-      <link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
-      <description>&amp;lt;p&amp;gt;The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/&amp;quot;&amp;gt;Irregular Bags $200 Million at $1.5 Billion Valuation&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Thu, 17 Dec 2026 05:31:30 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</guid>
-      <dc:creator>SecurityWeek News</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Artificial Intelligence</category>
-      <category>Cybersecurity Funding</category>
-      <category>AI</category>
-      <category>funding</category>
-      <category>Irregular</category>
-    </item>
-    <item>
       <title>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
       <link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
       <description>A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.
@@ -513,59 +655,12 @@ The backdoor, according to Bitdefender, has been detected in two intrusions at a
       <source url="https://www.proofpoint.com/us/rss.xml">Proofpoint News Feed</source>
     </item>
     <item>
-      <title>Recently Patched FortiWeb Vulnerability Comes Under Attack</title>
-      <link>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</link>
-      <description>&amp;lt;p&amp;gt;Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/&amp;quot;&amp;gt;Recently Patched FortiWeb Vulnerability Comes Under Attack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 14:22:28 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>exploited</category>
-      <category>Featured</category>
-      <category>Fortinet</category>
-      <category>FortiWeb</category>
-      <category>vulnerability</category>
-    </item>
-    <item>
       <title>UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas</title>
       <link>https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/</link>
       <description>The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised</description>
       <pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Oracle Patches 797 Vulnerabilities With December 2026 CSPU</title>
-      <link>https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/</link>
-      <description>&amp;lt;p&amp;gt;Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/&amp;quot;&amp;gt;Oracle Patches 797 Vulnerabilities With December 2026 CSPU&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 13:05:45 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>Oracle</category>
-      <category>Oracle CSPU</category>
-      <category>patches</category>
-      <category>vulnerability</category>
-    </item>
-    <item>
-      <title>$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</title>
-      <link>https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/</link>
-      <description>&amp;lt;p&amp;gt;The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/&amp;quot;&amp;gt;$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 16 Dec 2026 13:00:23 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/</guid>
-      <dc:creator>SecurityWeek News</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Cybersecurity Funding</category>
-      <category>Data Protection</category>
-      <category>Cyera</category>
-      <category>Data Security</category>
-      <category>funding</category>
-      <category>valuation</category>
     </item>
     <item>
       <title>Two Redis Engineers&amp;apos; GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key</title>
@@ -1050,88 +1145,6 @@ Attackers used a plugin’s own notice board to spread malicious code. A cloud s
       <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</guid>
       <dc:creator>Elizabeth Montalbano</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>UK Blames Russia&amp;apos;s FSB For June Cyber-Attack on Energy Sector</title>
-      <link>https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/</link>
-      <description>Britain sanctioned FSB Centre 16, naming it as the unit behind a June attack on its energy sector</description>
-      <pubDate>Mon, 14 Dec 2026 14:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031</title>
-      <link>https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured</link>
-      <description/>
-      <pubDate>Mon, 14 Dec 2026 13:52:29 +0000</pubDate>
-      <guid isPermaLink="true">https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured</guid>
-      <source url="https://www.proofpoint.com/us/rss.xml">Proofpoint News Feed</source>
-    </item>
-    <item>
-      <title>Monash IVF Patient Data Published Online Following Cyber-Attack</title>
-      <link>https://www.infosecurity-magazine.com/news/monash-ivf-data-published/</link>
-      <description>The Australian fertility provider has revealed that sensitive medical and financial data of patients was accessed by the threat actors</description>
-      <pubDate>Mon, 14 Dec 2026 13:45:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/monash-ivf-data-published/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks</title>
-      <link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
-      <description>Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa&amp;apos;s Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International&amp;apos;s Security Lab and the investigative newsroom Lighthouse Reports reported today.
-
-The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of</description>
-      <pubDate>Mon, 14 Dec 2026 18:46:33 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
-      <link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
-      <description>Threat actors compromised &amp;quot;zotero-mcp-server,&amp;quot; a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.
-
-&amp;quot;Zotero-mcp-server&amp;quot; is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research</description>
-      <pubDate>Mon, 14 Dec 2026 18:46:08 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>NemesIIS: What the first week of attacks means for IIS users</title>
-      <link>https://www.upguard.com/blog/nemesiis-iis-attacks</link>
-      <description>Attackers are exploiting NemesIIS (CVE-2026-142748) to steal ASP.NET machine keys. See which IIS servers are at risk and how to prioritize fixes.</description>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.upguard.com/blog/nemesiis-iis-attacks</guid>
-      <source url="https://www.upguard.com/blog/rss.xml">UpGuard Blog</source>
-    </item>
-    <item>
-      <title>AI Solves J.O. Mauborgone’s 1915 Cipher</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html</link>
-      <description>&amp;lt;p&amp;gt;Another historical cipher is &amp;lt;a href=&amp;quot;https://cyphersolver.com/mauborgne1915.html&amp;quot;&amp;gt;solved&amp;lt;/a&amp;gt; using AI.&amp;lt;/p&amp;gt;
-&amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known...&amp;lt;/p&amp;gt;&amp;lt;/blockquote&amp;gt;</description>
-      <pubDate>Mon, 14 Dec 2026 12:04:40 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>AI</category>
-      <category>cryptanalysis</category>
-      <category>cryptography</category>
-      <category>encryption</category>
-      <category>LLM</category>
-    </item>
-    <item>
-      <title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
-      <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
-      <description>CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.
-
-A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component</description>
-      <pubDate>Mon, 14 Dec 2026 17:10:03 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
   </channel>
 </rss>
