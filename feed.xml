@@ -5,9 +5,46 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:56:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:30:48 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
+      <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
+      <description>A critical flaw in the Linux kernel&amp;apos;s TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
+
+The result shows that a server is not out of the flaw&amp;apos;s reach just because Multipath TCP is switched off.
+
+A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the</description>
+      <pubDate>Sat, 19 Dec 2026 12:53:54 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Five Fake Meta Muse Apps on Apple&amp;apos;s App Store Hijack Facebook Accounts Despite 2FA</title>
+      <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
+      <description>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&amp;apos; interests and shopping preferences with Facebook and Instagram.
+
+&amp;quot;This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,&amp;quot; the social media giant said.
+
+The company has described Interests as</description>
+      <pubDate>Sat, 19 Dec 2026 12:27:04 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
+
+The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux</description>
+      <pubDate>Sat, 19 Dec 2026 12:19:06 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
     <item>
       <title>Friday Squid Blogging: Two Hours of Squid</title>
       <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html</link>
@@ -355,10 +392,10 @@ The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been descri
       <link>https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</link>
       <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.
 
-The vulnerabilities are listed below -
+Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software
 
 
-  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA</description>
+  CVE-2026-149556 (CVSS score:</description>
       <pubDate>Fri, 18 Dec 2026 10:48:19 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
@@ -1103,42 +1140,6 @@ The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows
 Successful exploitation of the flaw</description>
       <pubDate>Tue, 15 Dec 2026 18:05:00 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>AI Recovers Typing from Audio</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html</link>
-      <description>&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&amp;amp;#38;js_challenge=1&amp;amp;#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&amp;amp;#38;jsc_orig_r=&amp;quot;&amp;gt;Here&amp;amp;#8217;s&amp;lt;/a&amp;gt; someone who asked GPT Astra 6.3 to recover typing from a video.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;This isn&amp;amp;#8217;t new&amp;amp;#8212;we already know this is possible&amp;amp;#8212;but now it is easy and available to everyone.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 15 Dec 2026 12:03:49 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>AI</category>
-      <category>computer security</category>
-      <category>LLM</category>
-      <category>passwords</category>
-    </item>
-    <item>
-      <title>Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities</title>
-      <link>https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/</link>
-      <description>Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets</description>
-      <pubDate>Tue, 15 Dec 2026 11:15:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands</title>
-      <link>https://thehackernews.com/2026/12/citizen-developer-security-why-every.html</link>
-      <description>TL;DR:
-
-
-  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.
-  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from</description>
-      <pubDate>Tue, 15 Dec 2026 16:30:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/citizen-developer-security-why-every.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
