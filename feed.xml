@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:40:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:51:58 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -114,6 +114,15 @@ The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM
       <pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</guid>
       <dc:creator>Nate Nelson</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>How CISOs Are Compressing Post-Quantum Migration Plans</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans</link>
+      <description>Recent warnings about cryptographic weaknesses have security leaders accelerating the post-quantum cryptography migration plans, but moving faster without breaking things is hard.</description>
+      <pubDate>Fri, 18 Dec 2026 20:11:56 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans</guid>
+      <dc:creator>Jeffrey Schwartz</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
@@ -1166,17 +1175,6 @@ The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, alon
       <pubDate>Tue, 15 Dec 2026 13:45:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</title>
-      <link>https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html</link>
-      <description>By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload?
-
-ANY.RUN’s 2026 Threat</description>
-      <pubDate>Tue, 15 Dec 2026 18:10:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
   </channel>
 </rss>
