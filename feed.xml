@@ -5,9 +5,122 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:08:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:35:59 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</title>
+      <link>https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</link>
+      <description/>
+      <pubDate>Tue, 09 Feb 2027 16:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Carnegie Mellon, Duke Face AI-Assisted Cyberattacks</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks</link>
+      <description>The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.</description>
+      <pubDate>Wed, 23 Dec 2026 20:00:16 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks</guid>
+      <dc:creator>Tara Seals</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+      <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
+      <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.
+
+In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
+      <pubDate>Thu, 24 Dec 2026 01:06:16 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>&amp;apos;SyncPress&amp;apos; Campaign Kicks Off WordPress Attackapalooza</title>
+      <link>https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</link>
+      <description>A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.</description>
+      <pubDate>Wed, 23 Dec 2026 17:05:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</guid>
+      <dc:creator>Alexander Culafi</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
+      <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
+      <description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.
+
+&amp;quot;Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account</description>
+      <pubDate>Wed, 23 Dec 2026 22:20:51 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
+      <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
+      <description>A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console&amp;apos;s most privileged account.
+
+MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.
+
+Ops Manager is</description>
+      <pubDate>Wed, 23 Dec 2026 21:39:00 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</title>
+      <link>https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</link>
+      <description>Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and &amp;quot;could be used to execute arbitrary code as the Grafana process,&amp;quot; the company said in an advisory yesterday.
+
+The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on</description>
+      <pubDate>Wed, 23 Dec 2026 21:13:25 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/grafana-patches-critical-sql.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</title>
+      <link>https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</link>
+      <description>Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.
+
+The five affected sites are Vimm&amp;apos;s Lair, MyRealGames, Ziperto,</description>
+      <pubDate>Wed, 23 Dec 2026 20:59:06 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>MOTT Botnet Targets Exposed Android Devices in 83 Countries</title>
+      <link>https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/</link>
+      <description>An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed</description>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix</title>
+      <link>https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/</link>
+      <description>Agencies must fix the critical flaw by December 25 and check whether attackers got in first</description>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
+      <link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
+      <description>&amp;lt;p&amp;gt;The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/&amp;quot;&amp;gt;AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Artificial Intelligence</category>
+      <category>aerospace</category>
+      <category>AI</category>
+      <category>defense</category>
+    </item>
     <item>
       <title>DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</title>
       <link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
@@ -206,6 +319,15 @@ The company matched key IDs recorded in later successful sign-ins to client secr
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
+      <title>Identity Security 2027: Four Predictions and Recommendations</title>
+      <link>https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations</link>
+      <description>Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.</description>
+      <pubDate>Tue, 22 Dec 2026 21:30:16 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations</guid>
+      <dc:creator>Todd Thiemann</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
       <title>Zero-Click RCE Chain Opens Devices to Takeover via Google Messages</title>
       <link>https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages</link>
       <description>A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.</description>
@@ -331,21 +453,6 @@ According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socke
       <category>Data Breaches</category>
       <category>data breach</category>
       <category>Nestle</category>
-    </item>
-    <item>
-      <title>Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</title>
-      <link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
-      <description>&amp;lt;p&amp;gt;AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/&amp;quot;&amp;gt;Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 22 Dec 2026 12:18:55 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Incident Response</category>
-      <category>AdvancedMD</category>
-      <category>cyberattack</category>
-      <category>healthcare</category>
-      <category>LifeStance</category>
     </item>
     <item>
       <title>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</title>
@@ -1036,132 +1143,6 @@ The fixes are in versions 9.2.17 and 10.2.2, released on</description>
       <pubDate>Fri, 18 Dec 2026 09:45:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</title>
-      <link>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in</description>
-      <pubDate>Fri, 18 Dec 2026 14:26:08 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
-      <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
-      <description>An attacker used a stolen developer token to push unreviewed code to one of 1Password&amp;apos;s production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
-
-The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
-
-The company disclosed the theft on</description>
-      <pubDate>Fri, 18 Dec 2026 11:34:58 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
-      <description>Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp;amp;amp; WHM in &amp;quot;limited, targeted attacks,&amp;quot; Acronis, the backup and data protection company, said this week.
-
-Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is</description>
-      <pubDate>Fri, 18 Dec 2026 11:30:54 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
-      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
-      <description>ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
-
-Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
-
-&amp;quot;</description>
-      <pubDate>Fri, 18 Dec 2026 10:51:43 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</title>
-      <link>https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</link>
-      <description>SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that&amp;apos;s believed to have witnessed exploitation attempts in the wild.
-
-The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
-
-&amp;quot;The management console REST API of SonicWall SMA 1000 Series appliances</description>
-      <pubDate>Fri, 18 Dec 2026 10:51:26 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</title>
-      <link>https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</link>
-      <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.
-
-Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software
-
-
-  CVE-2026-149556 (CVSS score:</description>
-      <pubDate>Fri, 18 Dec 2026 10:48:19 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean</link>
-      <description>한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.</description>
-      <pubDate>Thu, 17 Dec 2026 22:55:02 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean</guid>
-      <dc:creator>Robert Lemos</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Abbott Suffers 14M+ Data Breach &amp;amp;amp; Class 1 Device Recall</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall</link>
-      <description>The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.</description>
-      <pubDate>Thu, 17 Dec 2026 22:35:32 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall</guid>
-      <dc:creator>Nate Nelson</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>What We Missed: Chinese Code Found in Air Force&amp;apos;s Platform One</title>
-      <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
-      <description>In this video, Dark Reading editors discuss some of the news they didn&amp;apos;t get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.</description>
-      <pubDate>Thu, 17 Dec 2026 21:30:07 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</guid>
-      <dc:creator>Rob Wright, Alexander Culafi</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
-      <link>https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</link>
-      <description>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
-
-One privately reported exploit, reproduced by the Node.js project&amp;apos;s security team, went further and ran code on the server.
-
-The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart</description>
-      <pubDate>Fri, 18 Dec 2026 01:18:21 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
-      <link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
-      <description>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.
-
-What&amp;apos;s interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.</description>
-      <pubDate>Fri, 18 Dec 2026 00:25:47 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
   </channel>
 </rss>
