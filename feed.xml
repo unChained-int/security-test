@@ -5,9 +5,197 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 04:52:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:08:30 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</title>
+      <link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
+      <description>A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.
+
+An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or</description>
+      <pubDate>Wed, 23 Dec 2026 18:26:04 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
+      <link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
+      <description>The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.
+
+Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.
+
+The fix is already in the stable kernels released</description>
+      <pubDate>Wed, 23 Dec 2026 17:46:48 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</title>
+      <link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
+      <description>Credentials exposed in last week&amp;apos;s breach of Redis&amp;apos;s development systems have been used to gain unauthorized access, the company said yesterday.
+
+It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.
+
+Which systems the credentials unlocked, when the access began, and who was behind it remain</description>
+      <pubDate>Wed, 23 Dec 2026 17:39:21 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Anthropic’s Offer to Fund Biology Research</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</link>
+      <description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;This essay was written with Barath Raghavan, and originally appeared in &amp;lt;a href=&amp;quot;https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai&amp;quot;&amp;gt;The Guardian&amp;lt;/a&amp;gt;.&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;AI is coming for biology.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;Last week, Anthropic &amp;lt;a href=&amp;quot;https://www.anthropic.com/conjectures&amp;quot;&amp;gt;announced&amp;lt;/a&amp;gt; new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;These are hypotheses: things that Claude is suggesting &amp;lt;em&amp;gt;might&amp;lt;/em&amp;gt; be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation&amp;amp;#8212;and that requires human scientists. To bridge this gap, ...&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 23 Dec 2026 12:01:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</guid>
+      <dc:creator>Bruce Schneier</dc:creator>
+      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
+      <category>Uncategorized</category>
+      <category>AI</category>
+      <category>LLM</category>
+    </item>
+    <item>
+      <title>Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</title>
+      <link>https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/</link>
+      <description>&amp;lt;p&amp;gt;Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/&amp;quot;&amp;gt;Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 23 Dec 2026 11:49:58 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>data breach</category>
+      <category>Japan</category>
+      <category>Sompo</category>
+    </item>
+    <item>
+      <title>Why Helpdesk Verification Has to Work Both Ways</title>
+      <link>https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html</link>
+      <description>A Teams message arrives from &amp;quot;IT Service Desk.&amp;quot; Teams marks the sender as external, but the request sounds routine. There&amp;apos;s a problem with the employee&amp;apos;s mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?
+
+Add the time pressure most social engineering relies on, and it&amp;apos;s the kind of request that can catch even a careful</description>
+      <pubDate>Wed, 23 Dec 2026 17:13:04 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</title>
+      <link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
+      <description>A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.
+
+This includes the website of Khaleej Times (&amp;quot;khaleejtimes[.]com&amp;quot;), one of the Gulf&amp;apos;s largest English-language newspapers and digital news outlets.
+
+&amp;quot;Add the ten media brands reached by November&amp;apos;s Optimizely supply-chain attack,</description>
+      <pubDate>Wed, 23 Dec 2026 17:11:17 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins</title>
+      <link>https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</link>
+      <description>The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.
+
+The attacker got into the cloud database service last week through a</description>
+      <pubDate>Wed, 23 Dec 2026 15:30:46 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Ivanti Takes ITSM Service Offline After ARTEX Attack</title>
+      <link>https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/</link>
+      <description>Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack</description>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day</title>
+      <link>https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</link>
+      <description>&amp;lt;p&amp;gt;The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/&amp;quot;&amp;gt;CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 23 Dec 2026 09:22:29 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>exploited</category>
+      <category>Featured</category>
+      <category>ServiceNow</category>
+      <category>vulnerability</category>
+      <category>Zero-Day</category>
+    </item>
+    <item>
+      <title>Voya Financial Discloses Data Breach Impacting Thousands</title>
+      <link>https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/</link>
+      <description>&amp;lt;p&amp;gt;Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/&amp;quot;&amp;gt;Voya Financial Discloses Data Breach Impacting Thousands&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 23 Dec 2026 09:15:10 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>data breach</category>
+      <category>Voya Financial</category>
+    </item>
+    <item>
+      <title>Duke University and CMU Restrict Online Access After AI Attacks</title>
+      <link>https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/</link>
+      <description>Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks</description>
+      <pubDate>Wed, 23 Dec 2026 09:15:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/</guid>
+      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
+    </item>
+    <item>
+      <title>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</title>
+      <link>https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</link>
+      <description>WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.
+
+The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.
+
+Those chats are encrypted</description>
+      <pubDate>Wed, 23 Dec 2026 13:51:46 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
+      <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
+      <description>Attackers who gained access to customers&amp;apos; Microsoft environments using credentials stolen from Ivanti&amp;apos;s cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.
+
+That means replacing the stolen credentials alone can leave the attackers a way back in.
+
+The company matched key IDs recorded in later successful sign-ins to client secrets that</description>
+      <pubDate>Wed, 23 Dec 2026 13:36:55 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</title>
+      <link>https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</link>
+      <description>&amp;lt;p&amp;gt;The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/&amp;quot;&amp;gt;Critical Trellix Vulnerabilities Linked to Zero-Day Attacks&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 23 Dec 2026 06:47:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</guid>
+      <dc:creator>Eduard Kovacs</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>exploited</category>
+      <category>Featured</category>
+      <category>Trellix</category>
+      <category>vulnerability</category>
+      <category>Zero-Day</category>
+    </item>
     <item>
       <title>Alleged ShinyHunters Members, BreachForums Founders Indicted</title>
       <link>https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted</link>
@@ -76,9 +264,7 @@ The discovery, reported by ZeroBEC, comes after it identified a phishing campaig
       <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
       <description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz&amp;apos;s open-source Milvus vector database.&amp;amp;nbsp;
 
-According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project&amp;apos;s own release pipeline.
-
-The</description>
+According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project&amp;apos;s own release</description>
       <pubDate>Tue, 22 Dec 2026 20:23:38 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
@@ -184,35 +370,6 @@ Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are m
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>US Charges Two Suspected ShinyHunters Hackers Held in France</title>
-      <link>https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/</link>
-      <description>&amp;lt;p&amp;gt;Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/&amp;quot;&amp;gt;US Charges Two Suspected ShinyHunters Hackers Held in France&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 22 Dec 2026 11:52:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Cybercrime</category>
-      <category>arrested</category>
-      <category>charged</category>
-      <category>Featured</category>
-      <category>hacker</category>
-      <category>ShinyHunters</category>
-    </item>
-    <item>
-      <title>Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense</title>
-      <link>https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/</link>
-      <description>&amp;lt;p&amp;gt;Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. &amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/&amp;quot;&amp;gt;Microsoft CEO Satya Nadella Takes Aim at AI Labs&amp;amp;#8217; Pricing for Cyber Defense&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/</guid>
-      <dc:creator>Associated Press</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Artificial Intelligence</category>
-      <category>AI</category>
-      <category>Microsoft</category>
-    </item>
-    <item>
       <title>Windows Updates Left Unpatched Weeks After Release</title>
       <link>https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/</link>
       <description>Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release</description>
@@ -221,20 +378,13 @@ Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are m
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
     </item>
     <item>
-      <title>Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</title>
-      <link>https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/</link>
-      <description>&amp;lt;p&amp;gt;The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/&amp;quot;&amp;gt;Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 22 Dec 2026 09:44:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Cloud Security</category>
-      <category>cloud security</category>
-      <category>cyberattack</category>
-      <category>Featured</category>
-      <category>Ivanti</category>
-      <category>Ivanti ITSM</category>
+      <title>What is attack surface management (ASM)?</title>
+      <link>https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/</link>
+      <description>Your attack surface never stands still, and neither should your defenses.</description>
+      <pubDate>Tue, 22 Dec 2026 09:51:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/</guid>
+      <source url="https://www.welivesecurity.com/en/rss/feed/">EsetBlog</source>
+      <category>Sidebar Position Top</category>
     </item>
     <item>
       <title>ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw</title>
@@ -267,22 +417,6 @@ The indictment, originally returned in December 2025, has charged Adel Zohair El
       <guid isPermaLink="true">https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</title>
-      <link>https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</link>
-      <description>&amp;lt;p&amp;gt;OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/&amp;quot;&amp;gt;Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 22 Dec 2026 07:06:58 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Mobile &amp;amp; Wireless</category>
-      <category>Vulnerabilities</category>
-      <category>Apple</category>
-      <category>Featured</category>
-      <category>iOS</category>
-      <category>Zero-Day</category>
     </item>
     <item>
       <title>Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
@@ -1028,131 +1162,6 @@ What&amp;apos;s interesting this week is how little some of these attacks depend
       <guid isPermaLink="true">https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>PHP Releases Patches Fixing New Series of Critical Vulnerabilities</title>
-      <link>https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/</link>
-      <description>A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language</description>
-      <pubDate>Thu, 17 Dec 2026 15:05:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes</title>
-      <link>https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/</link>
-      <description>Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer</description>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</title>
-      <link>https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</link>
-      <description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP&amp;apos;s Apache module since 2003 and 2005, according to the advisories published today.
-
-Where a server&amp;apos;s setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been</description>
-      <pubDate>Thu, 17 Dec 2026 20:25:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
-      <link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
-      <description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.
-
-At the heart of the attack lie AI agent skills,</description>
-      <pubDate>Thu, 17 Dec 2026 20:19:19 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title>
-      <link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link>
-      <description>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.
-
-Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.
-
-Ethereum&amp;apos;s developers are</description>
-      <pubDate>Thu, 17 Dec 2026 19:54:20 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Redis Swaps Signing Key After Attack on Its Build Systems</title>
-      <link>https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/</link>
-      <description>Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups</description>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
-      <link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
-      <description>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.
-
-Researchers at the University of Toronto&amp;apos;s Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.
-
-Candiru is an Israeli company that sells</description>
-      <pubDate>Thu, 17 Dec 2026 19:21:19 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>ARTEX-Like Frameworks Account for Third of Critical Incidents</title>
-      <link>https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/</link>
-      <description>ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX</description>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>Hackers Abuse jsDelivr and Lowe&amp;apos;s CDNs to Deploy WebRTC Payment Card Skimmers</title>
-      <link>https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</link>
-      <description>Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).
-
-&amp;quot;It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,&amp;quot; Reflectiz security researcher Or Sahar said. &amp;quot;The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.</description>
-      <pubDate>Thu, 17 Dec 2026 18:27:41 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
-      <link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link>
-      <description>AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&amp;amp;nbsp;
-
-On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of</description>
-      <pubDate>Thu, 17 Dec 2026 18:10:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations</title>
-      <link>https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/</link>
-      <description>Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems</description>
-      <pubDate>Thu, 17 Dec 2026 12:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>New Cryptanalytic Results Against ECC</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html</link>
-      <description>&amp;lt;p&amp;gt;Eike Kiltz, a human cryptographer, just published a &amp;lt;a href=&amp;quot;https://hexagonmath.org/pdf/2612.03048v1&amp;quot;&amp;gt;new cryptanalytic result&amp;lt;/a&amp;gt; against ECC. He improved on &amp;lt;a href=&amp;quot;https://hexagonmath.org/pdf/2612.02490v1&amp;quot;&amp;gt;another cryptanalytic result&amp;lt;/a&amp;gt;, published by Kaiya Zhang, another human cryptographer, just a day earlier.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;Thomas Ptacek&amp;amp;#8217;s &amp;lt;a href=&amp;quot;https://news.ycombinator.com/item?id=50926820&amp;quot;&amp;gt;comments&amp;lt;/a&amp;gt;:&amp;lt;/p&amp;gt;
-&amp;lt;blockquote&amp;gt;&amp;lt;p&amp;gt;If this holds this is a huge result. The constant factor in Zhang&amp;amp;#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&amp;amp;#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&amp;amp;#8217;d be in &amp;amp;#8220;P-256 and secp256k1 are dead&amp;amp;#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated...&amp;lt;/p&amp;gt;&amp;lt;/blockquote&amp;gt;</description>
-      <pubDate>Thu, 17 Dec 2026 12:06:30 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>algorithms</category>
-      <category>cryptanalysis</category>
-      <category>cryptography</category>
     </item>
   </channel>
 </rss>
