@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:05:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:30:03 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -15,6 +15,54 @@
       <pubDate>Tue, 09 Feb 2027 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html</link>
+      <description>&amp;lt;p&amp;gt;Scientists are &amp;lt;a href=&amp;quot;https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino&amp;quot;&amp;gt;warning&amp;lt;/a&amp;gt; that this season&amp;amp;#8217;s El Nino will result in more jumbo squid off the Calfornia coast.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Fri, 25 Dec 2026 22:01:41 +0000</pubDate>
+      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html</guid>
+      <dc:creator>Bruce Schneier</dc:creator>
+      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
+      <category>Uncategorized</category>
+      <category>squid</category>
+    </item>
+    <item>
+      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+      <link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+      <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university&amp;apos;s network as attack infrastructure to target WordPress websites.
+
+&amp;quot;The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,&amp;quot; Censys researchers Andrew Northern and</description>
+      <pubDate>Fri, 25 Dec 2026 23:58:52 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
+      <description>Attackers exploited a bug in Coinbase&amp;apos;s deposit processing today to steal the cryptocurrency exchange&amp;apos;s own money, the company said.
+
+It called the loss &amp;quot;a small amount&amp;quot; of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.
+
+&amp;quot;Earlier this morning we detected a deposit processing bug that was exploited</description>
+      <pubDate>Fri, 25 Dec 2026 22:49:21 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
+      <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
+      <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
+
+The attack goes through the database management tool&amp;apos;s PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.
+
+Updating the usual</description>
+      <pubDate>Fri, 25 Dec 2026 21:23:47 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
       <title>In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</title>
@@ -1085,51 +1133,6 @@ Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic
       <pubDate>Mon, 21 Dec 2026 09:15:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/</guid>
       <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures</title>
-      <link>https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/</link>
-      <description>VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/</guid>
-      <source url="https://www.infosecurity-magazine.com/rss/news/">Unknown Source</source>
-    </item>
-    <item>
-      <title>FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist</title>
-      <link>https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html</link>
-      <description>The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.
-
-&amp;quot;TraderTraitor actors operated a fictitious company, &amp;apos;CITA</description>
-      <pubDate>Mon, 21 Dec 2026 12:57:23 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
-      <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
-      <description>A critical flaw in the Linux kernel&amp;apos;s TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
-
-The result shows that a server is not out of the flaw&amp;apos;s reach just because Multipath TCP is switched off.
-
-A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the</description>
-      <pubDate>Sat, 19 Dec 2026 12:53:54 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Five Fake Meta Muse Apps on Apple&amp;apos;s App Store Hijack Facebook Accounts Despite 2FA</title>
-      <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
-      <description>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users&amp;apos; interests and shopping preferences with Facebook and Instagram.
-
-&amp;quot;This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,&amp;quot; the social media giant said.
-
-The company has described Interests as</description>
-      <pubDate>Sat, 19 Dec 2026 12:27:04 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
   </channel>
 </rss>
