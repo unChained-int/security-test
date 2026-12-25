@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 04:44:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:05:59 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -15,6 +15,73 @@
       <pubDate>Tue, 09 Feb 2027 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</title>
+      <link>https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/</link>
+      <description>&amp;lt;p&amp;gt;Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/&amp;quot;&amp;gt;In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Fri, 25 Dec 2026 12:33:46 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/</guid>
+      <dc:creator>SecurityWeek News</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Data Breaches</category>
+      <category>In Other News</category>
+    </item>
+    <item>
+      <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
+      <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
+      <description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
+
+&amp;quot;It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA</description>
+      <pubDate>Fri, 25 Dec 2026 15:31:01 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
+      <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
+      <description>An nginx server that rejected a client&amp;apos;s certificate accepted the same client&amp;apos;s next request, because the failed first attempt had changed which certificate authorities the server trusted.
+
+The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices</description>
+      <pubDate>Fri, 25 Dec 2026 14:45:38 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
+      <link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
+      <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone&amp;apos;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
+
+Research by the</description>
+      <pubDate>Fri, 25 Dec 2026 12:23:34 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
+      <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+      <description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&amp;apos;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project&amp;apos;s marketplace signing key, researchers found, hours after that key and other CI</description>
+      <pubDate>Fri, 25 Dec 2026 11:39:38 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
+      <link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+      <description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&amp;apos;s anacron that&amp;apos;s capable of running a small, preselected payload with root privileges.
+
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job</description>
+      <pubDate>Fri, 25 Dec 2026 11:16:28 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
       <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
@@ -536,22 +603,6 @@ The company matched key IDs recorded in later successful sign-ins to client secr
       <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</title>
-      <link>https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</link>
-      <description>&amp;lt;p&amp;gt;The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/&amp;quot;&amp;gt;Critical Trellix Vulnerabilities Linked to Zero-Day Attacks&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Wed, 23 Dec 2026 06:47:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</guid>
-      <dc:creator>Eduard Kovacs</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>exploited</category>
-      <category>Featured</category>
-      <category>Trellix</category>
-      <category>vulnerability</category>
-      <category>Zero-Day</category>
     </item>
     <item>
       <title>Alleged ShinyHunters Members, BreachForums Founders Indicted</title>
@@ -1079,58 +1130,6 @@ The company has described Interests as</description>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
-
-The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux</description>
-      <pubDate>Sat, 19 Dec 2026 12:19:06 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Friday Squid Blogging: Two Hours of Squid</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html</link>
-      <description>&amp;lt;p&amp;gt;The Monterey Bay Aquarium has a &amp;lt;a href=&amp;quot;https://www.youtube.com/watch?v=J2UyOTS3UCE&amp;quot;&amp;gt;two-hour&amp;lt;/a&amp;gt; video from their squid tank. Perfect background video for whatever you&amp;amp;#8217;re doing.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;One comment: &amp;amp;#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&amp;amp;#8221;&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;As usual, you can also use this squid post to talk about the security stories in the news that I haven&amp;amp;#8217;t covered.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;&amp;lt;a href=&amp;quot;https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html&amp;quot;&amp;gt;Blog moderation policy.&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;</description>
-      <pubDate>Fri, 18 Dec 2026 22:03:46 +0000</pubDate>
-      <guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html</guid>
-      <dc:creator>Bruce Schneier</dc:creator>
-      <source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-      <category>Uncategorized</category>
-      <category>squid</category>
-    </item>
-    <item>
-      <title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
-      <description>Governments are warning that major attacks on critical infrastructure targets like Poland&amp;apos;s will grow more and more common in the AI era.</description>
-      <pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</guid>
-      <dc:creator>Nate Nelson</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>How CISOs Are Compressing Post-Quantum Migration Plans</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans</link>
-      <description>Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.</description>
-      <pubDate>Fri, 18 Dec 2026 20:11:56 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans</guid>
-      <dc:creator>Jeffrey Schwartz</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack</title>
-      <link>https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack</link>
-      <description>Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA&amp;apos;s Known Exploited Vulnerabilities catalog.</description>
-      <pubDate>Fri, 18 Dec 2026 18:38:26 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack</guid>
-      <dc:creator>Alexander Culafi</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
   </channel>
 </rss>
