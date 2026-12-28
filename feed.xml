@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:54:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:54:00 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -15,6 +15,19 @@
       <pubDate>Tue, 09 Feb 2027 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
+      <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+      <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
+
+The editor&amp;apos;s strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.
+
+The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the</description>
+      <pubDate>Mon, 28 Dec 2026 08:34:29 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
       <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
@@ -1151,17 +1164,6 @@ The clearest exposure is the API key that the Gemini CLI&amp;apos;s test jobs us
 The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating</description>
       <pubDate>Mon, 21 Dec 2026 17:00:25 +0530</pubDate>
       <guid isPermaLink="true">https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Your Post-Quantum Migration Needs Five Deadlines</title>
-      <link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
-      <description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.
-
-Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and</description>
-      <pubDate>Mon, 21 Dec 2026 17:00:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</guid>
       <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
