@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Wed, 30 Dec 2026 13:42:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:17:18 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -14,6 +14,54 @@
       <description/>
       <pubDate>Tue, 09 Feb 2027 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>CISA Urges Immediate Patching of Seven Exploited Vulnerabilities</title>
+      <link>https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/</link>
+      <description>&amp;lt;p&amp;gt;The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.&amp;lt;/p&amp;gt;
+&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/&amp;quot;&amp;gt;CISA Urges Immediate Patching of Seven Exploited Vulnerabilities&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
+      <pubDate>Wed, 30 Dec 2026 17:34:33 +0000</pubDate>
+      <guid isPermaLink="true">https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/</guid>
+      <dc:creator>Ionut Arghire</dc:creator>
+      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
+      <category>Vulnerabilities</category>
+      <category>CISA KEV</category>
+      <category>exploited</category>
+      <category>vulnerability</category>
+    </item>
+    <item>
+      <title>Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
+      <link>https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</link>
+      <description>A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.
+
+The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by</description>
+      <pubDate>Wed, 30 Dec 2026 20:48:58 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</title>
+      <link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
+      <description>UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.
+
+The list of critical- and high-severity flaws is below -
+
+
+  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the</description>
+      <pubDate>Wed, 30 Dec 2026 20:37:26 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates</title>
+      <link>https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation</link>
+      <description>The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.</description>
+      <pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation</guid>
+      <dc:creator>Robert Lemos</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
@@ -341,21 +389,6 @@ The vulnerabilities are listed below -</description>
       <guid isPermaLink="true">https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/</guid>
       <source url="https://www.welivesecurity.com/en/rss/feed/">EsetBlog</source>
       <category>Sidebar Position Top</category>
-    </item>
-    <item>
-      <title>PaperCut Rolls Out Patches for Exploited Zero-Days</title>
-      <link>https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/</link>
-      <description>&amp;lt;p&amp;gt;PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.&amp;lt;/p&amp;gt;
-&amp;lt;p&amp;gt;The post &amp;lt;a href=&amp;quot;https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/&amp;quot;&amp;gt;PaperCut Rolls Out Patches for Exploited Zero-Days&amp;lt;/a&amp;gt; appeared first on &amp;lt;a href=&amp;quot;https://www.securityweek.com&amp;quot;&amp;gt;SecurityWeek&amp;lt;/a&amp;gt;.&amp;lt;/p&amp;gt;</description>
-      <pubDate>Tue, 29 Dec 2026 08:42:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/</guid>
-      <dc:creator>Ionut Arghire</dc:creator>
-      <source url="https://www.securityweek.com/feed">SecurityWeek</source>
-      <category>Vulnerabilities</category>
-      <category>exploited</category>
-      <category>PaperCut</category>
-      <category>vulnerability</category>
-      <category>Zero-Day</category>
     </item>
     <item>
       <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
@@ -1009,30 +1042,6 @@ In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as 
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
-      <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
-      <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
-      <description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.
-
-&amp;quot;Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account</description>
-      <pubDate>Wed, 23 Dec 2026 22:20:51 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
-      <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
-      <description>A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console&amp;apos;s most privileged account.
-
-MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.
-
-Ops Manager is</description>
-      <pubDate>Wed, 23 Dec 2026 21:39:00 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
       <title>MOTT Botnet Targets Exposed Android Devices in 83 Countries</title>
       <link>https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/</link>
       <description>An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed</description>
@@ -1155,44 +1164,6 @@ Ops Manager is</description>
       <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement</guid>
       <dc:creator>Arielle Waldman</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
-      <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
-      <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.</description>
-      <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
-      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</guid>
-      <dc:creator>BrianKrebs</dc:creator>
-      <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
-      <category>A Little Sunshine</category>
-      <category>Data Breaches</category>
-      <category>Ne&amp;apos;er-Do-Well News</category>
-      <category>Abdel-Kahim El Ahmadi</category>
-      <category>Adel Zohair El Mainy</category>
-      <category>Allison Nixon</category>
-      <category>Austin Larsen</category>
-      <category>Charles Carmakal</category>
-      <category>Gabriel Kimiaie-Asadi Bildstein</category>
-      <category>Gnostic Players</category>
-      <category>Google Threat Intelligence Group</category>
-      <category>Instructure</category>
-      <category>iVerify</category>
-      <category>Kuroi</category>
-      <category>LAPSUS$</category>
-      <category>Pepijn van der Stap</category>
-      <category>Raphael Lenoir</category>
-      <category>RTL</category>
-      <category>Salesloft</category>
-      <category>Salesloft Drift</category>
-      <category>Scattered LAPSUS$ Hunters</category>
-      <category>Scattered Spider</category>
-      <category>Sébastien Raoult</category>
-      <category>Sezyo Kaizen</category>
-      <category>ShinyHunters</category>
-      <category>Snowflake</category>
-      <category>TeamPCP</category>
-      <category>The Department of Justice</category>
-      <category>Unit 221B</category>
     </item>
   </channel>
 </rss>
