@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:07:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:01:55 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -15,6 +15,38 @@
       <pubDate>Tue, 09 Feb 2027 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
+      <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+      <description>An intruder gained access to some of the Apache Software Foundation&amp;apos;s internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
+
+The way in was a public demo of Apache Syncope, the foundation&amp;apos;s own identity management software, and the intrusion was identified on December 8.
+
+The demo gave visitors administrator credentials for</description>
+      <pubDate>Wed, 30 Dec 2026 08:08:42 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Why One-Size-Fits-All AI Governance Fails in APAC</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</link>
+      <description>Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;amp;amp;A, IQSIGHT&amp;apos;s Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.</description>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</guid>
+      <dc:creator>Kristina Beek</dc:creator>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Happy 17th Birthday to KrebsOnSecurity.com</title>
+      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+      <description>KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we&amp;apos;ve learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.</description>
+      <pubDate>Tue, 29 Dec 2026 23:17:21 +0000</pubDate>
+      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
+      <dc:creator>BrianKrebs</dc:creator>
+      <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
+      <category>Other</category>
     </item>
     <item>
       <title>Google Working to Identify Hacker Who Stole Gemini AI Code</title>
@@ -1010,19 +1042,6 @@ An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
-      <link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
-      <description>The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.
-
-Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.
-
-The fix is already in the stable kernels released</description>
-      <pubDate>Wed, 23 Dec 2026 17:46:48 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
       <title>Anthropic’s Offer to Fund Biology Research</title>
       <link>https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</link>
       <description>&amp;lt;p&amp;gt;&amp;lt;em&amp;gt;This essay was written with Barath Raghavan, and originally appeared in &amp;lt;a href=&amp;quot;https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai&amp;quot;&amp;gt;The Guardian&amp;lt;/a&amp;gt;.&amp;lt;/em&amp;gt;&amp;lt;/p&amp;gt;
@@ -1175,23 +1194,6 @@ The fix is already in the stable kernels released</description>
       <pubDate>Mon, 21 Dec 2026 21:48:37 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews</guid>
       <dc:creator>Rob Wright</dc:creator>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>15 Cyber Threats Since 2012 That Never Went Away</title>
-      <link>https://www.upguard.com/blog/15-cyber-threats-since-2012</link>
-      <description>UpGuard turns 15. We picked one cyber threat from each year since 2012 and found where most of them resurfaced, from Target in 2013 to TanStack in 2026.</description>
-      <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.upguard.com/blog/15-cyber-threats-since-2012</guid>
-      <source url="https://www.upguard.com/blog/rss.xml">UpGuard Blog</source>
-    </item>
-    <item>
-      <title>Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains</title>
-      <link>https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains</link>
-      <description>The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.</description>
-      <pubDate>Mon, 21 Dec 2026 19:31:58 +0000</pubDate>
-      <guid isPermaLink="true">https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains</guid>
-      <dc:creator>Alexander Culafi</dc:creator>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
   </channel>
