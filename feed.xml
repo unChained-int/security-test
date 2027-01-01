@@ -5,7 +5,7 @@
     <link>https://github.com/unChained-int/security-test</link>
     <description>Aggregierter RSS-Feed aus führenden IT-Security, Privacy und Cyber Policy Quellen</description>
     <language>de</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:30:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:32:25 +0000</lastBuildDate>
     <generator>RSS-Aggregator Script</generator>
     <atom:link href="https://raw.githubusercontent.com/unChained-int/security-test/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -15,6 +15,72 @@
       <pubDate>Tue, 09 Feb 2027 16:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</title>
+      <link>https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html</link>
+      <description>Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and</description>
+      <pubDate>Fri, 01 Jan 2027 17:00:00 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</title>
+      <link>https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</link>
+      <description>ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own &amp;quot;Hugging Face moment&amp;quot; after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates.
+
+The cybersecurity company blamed the incident on an internal red team exercise and</description>
+      <pubDate>Fri, 01 Jan 2027 16:50:28 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years</title>
+      <link>https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</link>
+      <description>Anthropic has confirmed that it &amp;quot;unintentionally&amp;quot; transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app.
+
+&amp;quot;We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,&amp;quot; the artificial</description>
+      <pubDate>Fri, 01 Jan 2027 16:02:44 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</title>
+      <link>https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</link>
+      <description>Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
+
+&amp;quot;Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,&amp;quot; the company said in an advisory.</description>
+      <pubDate>Fri, 01 Jan 2027 12:32:29 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens</title>
+      <link>https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</link>
+      <description>Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
+
+The company said an unauthorized third-party used a Zapier team member&amp;apos;s account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not</description>
+      <pubDate>Fri, 01 Jan 2027 12:24:38 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
+    </item>
+    <item>
+      <title>CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation</title>
+      <link>https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
+
+The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.
+
+&amp;quot;</description>
+      <pubDate>Fri, 01 Jan 2027 11:17:13 +0530</pubDate>
+      <guid isPermaLink="true">https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html</guid>
+      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
+      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
       <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
@@ -868,32 +934,6 @@ The five-month-long effort, dubbed Operation HAECHI-VII, took place between July
       <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
-      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</link>
-      <description>Attackers exploited a bug in Coinbase&amp;apos;s deposit processing today to steal the cryptocurrency exchange&amp;apos;s own money, the company said.
-
-It called the loss &amp;quot;a small amount&amp;quot; of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.
-
-&amp;quot;Earlier this morning we detected a deposit processing bug that was exploited</description>
-      <pubDate>Fri, 25 Dec 2026 22:49:21 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
-      <link>https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</link>
-      <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
-
-The attack goes through the database management tool&amp;apos;s PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.
-
-Updating the usual</description>
-      <pubDate>Fri, 25 Dec 2026 21:23:47 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
       <title>This Week in Tech: AI Agents Go Off Script, Gmail Backtracks, and Arc Shuts Down</title>
       <link>https://www.techrepublic.com/article/this-week-in-tech-ai-agents-go-off-script-gmail-backtracks-and-arc-shuts-down/</link>
       <description>&amp;lt;p&amp;gt;See what you missed in Daily Tech Insider from Dec. 21–24.&amp;lt;/p&amp;gt;
@@ -931,50 +971,6 @@ Updating the usual</description>
       <category>Newsletter Roundup</category>
       <category>openai eim-1</category>
       <category>proton translate</category>
-    </item>
-    <item>
-      <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
-      <link>https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</link>
-      <description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
-
-&amp;quot;It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA</description>
-      <pubDate>Fri, 25 Dec 2026 15:31:01 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
-      <link>https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</link>
-      <description>An nginx server that rejected a client&amp;apos;s certificate accepted the same client&amp;apos;s next request, because the failed first attempt had changed which certificate authorities the server trusted.
-
-The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices</description>
-      <pubDate>Fri, 25 Dec 2026 14:45:38 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
-      <link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
-      <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone&amp;apos;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
-
-Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
-
-Research by the</description>
-      <pubDate>Fri, 25 Dec 2026 12:23:34 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
-    </item>
-    <item>
-      <title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
-      <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
-      <description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&amp;apos;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project&amp;apos;s marketplace signing key, researchers found, hours after that key and other CI</description>
-      <pubDate>Fri, 25 Dec 2026 11:39:38 +0530</pubDate>
-      <guid isPermaLink="true">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
-      <dc:creator>info@thehackernews.com (The Hacker News)</dc:creator>
-      <source url="https://feeds.feedburner.com/TheHackersNews?format=xml">The Hacker News</source>
     </item>
     <item>
       <title>The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting</title>
